@@ -1,0 +1,12 @@
+{
+  "stock": "AAPL",
+  "training_period": "2012-2022",
+  "past5_log_percent_q10": -4.327494956355071,
+  "past5_log_percent_q90": 4.97620172552543,
+  "source_sha256": "0dee15ead908a560baa8345df9d15e23e75177a25a3bab5a5f9b2af62a570258",
+  "published_aggregate_only": true,
+  "n_events2025": 65,
+  "n_reversals2025": 42,
+  "nonoverlap_thinning": 22,
+  "news_density_window_sessions": 5
+}

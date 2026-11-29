@@ -1,0 +1,19 @@
+{
+  "status": "PASSED",
+  "abstract_words": 193,
+  "introduction_words": 400,
+  "discussion_words": 150,
+  "conclusion_words": 101,
+  "technical_contrasts": 8,
+  "fusion_raw_and_calibrated_settings": 10,
+  "matched_value_contrasts": 9,
+  "equations": 8,
+  "references": 16,
+  "feature_definitions_verified": true,
+  "user_updated_funding": true,
+  "final_author_approval_not_asserted": true,
+  "byte_identical_replay": true,
+  "new_fits": 0,
+  "new_pvalues": 0,
+  "new_2026_financial_evaluation": 0
+}

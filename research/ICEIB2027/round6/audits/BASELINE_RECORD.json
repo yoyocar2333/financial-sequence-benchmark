@@ -1,0 +1,11 @@
+{
+  "stage": "ICEIB2027_R6",
+  "date": "2026-11-29",
+  "baseline_pages": 8,
+  "baseline_Word_sha256": "2282090b0a829b468b6d034b94ecb6d3a3928a025fe3d8f8dba71a989169fbea",
+  "baseline_PDF_sha256": "3048d7cc8e2aaeeebc6d2071981d0128b06242637c0b8c934956ae704e97a6dd",
+  "source_commit": "fd4ab00fe3c8ab2e4fd4d0dfdbf267f74608bf70",
+  "scientific_evidence_commit": "6f29a9f8375b21ac2894878aa424f12b8d6fa138",
+  "Funding_authority": "Professor statement relayed by user2026-11-29 supersedes earlier no-funding statement",
+  "Data_availability_authority": "User approved precise revision-specific wording; final author approval not yet asserted"
+}

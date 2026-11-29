@@ -14,7 +14,7 @@ def revision(bundle):
   p=Path(bundle)/name
   if p.exists():
    stage=json.loads(p.read_text()).get('stage','')
-   if stage in ['ICEIB2027_R2','ICEIB2027_R3','ICEIB2027_R4','ICEIB2027_R5']:return stage.rsplit('_',1)[-1].lower()
+   if stage in ['ICEIB2027_R2','ICEIB2027_R3','ICEIB2027_R4','ICEIB2027_R5','ICEIB2027_R6']:return stage.rsplit('_',1)[-1].lower()
  return 'r2'
 
 def build(repo,out):
@@ -27,6 +27,8 @@ def build(repo,out):
   if Path(out).exists():raise FileExistsError('Choose a new output directory; original conference baseline is preserved')
   Path(out).mkdir(parents=True)
   names=['PAPER_TEMPLATE.md','ABSTRACT.md','EVIDENCE_VERSION.json'] if third else ['REVISED_PAPER_TEMPLATE.md','ICEIB2027_REVISED_ABSTRACT.md']
+  if revision(current)=='r6':
+   names.append('REFERENCES.json');shutil.copytree(current/'figures',Path(out)/'figures')
   for name in names:shutil.copy2(current/name,Path(out)/name)
   if third:
    (Path(out)/'audits').mkdir()

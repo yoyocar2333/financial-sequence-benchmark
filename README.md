@@ -111,4 +111,4 @@ python -B scripts/e9a_reproduce.py --bundle research/E9a --out /tmp/e9b_replay_N
 
 ## ICEIB2027 conference preparation
 
-[教授補充修訂版](research/ICEIB2027/round5/ICEIB2027_FULL_PAPER.md)、[194字獨立摘要](research/ICEIB2027/round5/ABSTRACT.md)、[三項建議核對](research/ICEIB2027/round5/PROFESSOR_FOLLOWUP_RESPONSE.md)與[來源重現](research/ICEIB2027/round5/README.md)。Introduction/Related Work擴充為244字，2.4開發控制與統計評估保留，融合主表補齊Logistic、XGBoost、LightGBM、LSTM、Mamba十組設定。全文8頁、獨立摘要1頁；原字級／樣式／邊界保留，架構圖移補充材料。原始數值、校準器、檢定與前版不變，未新增金融訓練或2026評估。模板Word/PDF與學長範例私有保存；原生字型、投稿管道及作者最終批准仍需核對。更新PR #11，不合併或投稿。
+[Round 6學術補強稿](research/ICEIB2027/round6/ICEIB2027_FULL_PAPER.md)、[193字主摘要](research/ICEIB2027/round6/ABSTRACT.md)、[修訂報告](research/ICEIB2027/round6/ACADEMIC_CONTENT_ENHANCEMENT_REPORT.md)與[重現／補充索引](research/ICEIB2027/round6/README.md)。前言400字，Discussion150字，Conclusion101字；16篇文獻、八條公式、正文方法圖、全部八項技術與十組融合比較。新增完整特徵／時間定義、匹配控制與跨模型解讀；原始結果不變，沒有新金融訓練或2026評估。依教授最新指示更新NSTC經費與作者分工，資料聲明限定本輪修訂。預覽全文8頁、獨立摘要1頁；Word保留原字型／樣式／邊界，PDF原生字型與最後作者批准仍需核對。模板二進位檔及原始金融／新聞資料保持私有；更新PR #11，不合併或投稿。

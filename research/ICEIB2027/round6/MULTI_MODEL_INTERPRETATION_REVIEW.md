@@ -1,0 +1,12 @@
+# Multi-model interpretation review
+
+- Technical table retains four architectures×two stocks. Only TSLA XGBoost has a positive primary point effect; its CI crosses zero. Small tree changes and negative sequence point effects do not establish an architecture interaction.
+- Fusion table retains all five price-expert families×two stocks, raw and calibrated against SAME weights/constants. Raw effects are all negative. Calibrated LR/XGBoost/LightGBM effects remain negative; positive point estimates occur only for two AAPL sequence configurations, not TSLA. The manuscript says exactly this, replacing the unsupported architecture-specific causal inference.
+- Calibration changes the entire pipeline. LSTM mean raw/calibrated AUC.583474 is stable while Brier improves; Mamba mean.573053→.549749 includes seed46 with negative slope−.1597887869304916. That seed's raw AUC.5582620713483631 becomes.44173792865163686; this is ranking reversal, not new information. Full [per-seed coefficients](../round3/tables/CALIBRATION_PER_SEED.csv) are preserved.
+- Width-matched LR has larger negative effects than these tree configurations, but capacity/regularization causes are hypotheses. Main prose lists all nine value-control effects in identical zero/duplicate/price order; the [full extended table](SUPPLEMENTARY_EXTENDED_EXPOSITION.md) and [all12 contrast source](../../E9b/tables/development_all12_contrasts.csv) retain CIs and corrections.
+- Sequential allocation's positive C6 contrast is confined to2017–2018 startup and weakens at block120. It is not a persistent complementarity result.
+- Price→density→sentiment point arithmetic is not causal attribution. The primary total comparison has Holm2 p=.1512; secondary hierarchical p=.028 is delay-sensitive and does not beat the historical prior. No simple baseline is hidden.
+
+Each model/stock/cohort can change prediction dispersion and estimation. These observations motivate controls, not model selection on the explored test period. All negative, zero-crossing and locally significant exceptions are retained in the main or explicit supplements; there is no cross-cohort score ranking or pooled p-value claim.
+
+The frozen fusion-weight file confirms TSLA logistic/LightGBM/Mamba all select F_weight=1. Identical rows are accounting-only choices, not independent neural/tree corroboration. The main text now makes this explicit and retains the unfavorable event-feature primary contrast (gain−.001248, p=.3445).
