@@ -4,11 +4,11 @@
 
 | 我想看 | 從這裡開始 |
 | --- | --- |
-| 最新投稿稿件 | [ICEIB 2027 論文索引](research/ICEIB2027/README.md) · [Round 7 正文](research/ICEIB2027/round7/ICEIB2027_FULL_PAPER.md) |
-| 實驗結果 | [跨實驗摘要](docs/RESEARCH_SUMMARY_ZH_TW.md) · [投稿版補充結果](research/ICEIB2027/round7/SUPPLEMENTARY_MATERIALS.md) |
+| 最新投稿稿件 | [ICEIB 2027 論文索引](research/ICEIB2027/README.md) · [Round 8 正文](research/ICEIB2027/round8/ICEIB2027_FULL_PAPER.md) |
+| 實驗結果 | [跨實驗摘要](docs/RESEARCH_SUMMARY_ZH_TW.md) · [投稿版補充結果](research/ICEIB2027/round8/SUPPLEMENTARY_MATERIALS.md) |
 | 重現結果 | [公開重現指南](docs/REPRODUCIBILITY.md) · [程式入口](scripts/RESEARCH_CODE_INDEX.md) |
 
-**主要發現**：技術特徵未建立穩定增益。財報融合的部分改善可由簡單的機率收縮重現。Apple 新聞實驗中，發文密度重現大部分觀察到的分數改善，追加情緒的點估計較小。三類實驗各自對照同批樣本上的基準。詳見 [Round 7 正文](research/ICEIB2027/round7/ICEIB2027_FULL_PAPER.md)。
+**主要發現**：技術特徵未建立穩定增益。財報融合的部分改善可由簡單的機率收縮重現。Apple 新聞實驗中，發文密度重現大部分觀察到的分數改善，追加情緒的點估計較小。三類實驗各自對照同批樣本上的基準。詳見 [Round 8 正文](research/ICEIB2027/round8/ICEIB2027_FULL_PAPER.md)。
 
 ## 研究歷程與重現命令
 

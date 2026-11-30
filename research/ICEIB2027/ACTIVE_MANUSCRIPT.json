@@ -1,9 +1,9 @@
 {
-  "stage": "ICEIB2027_R7",
-  "source_directory": "round7",
-  "manuscript": "round7/ICEIB2027_FULL_PAPER.md",
-  "source_template": "round7/PAPER_TEMPLATE.md",
-  "builder": "scripts/iceib2027_r7_build.py",
+  "stage": "ICEIB2027_R8",
+  "source_directory": "round8",
+  "manuscript": "round8/ICEIB2027_FULL_PAPER.md",
+  "source_template": "round8/PAPER_TEMPLATE.md",
+  "builder": "scripts/iceib2027_r8_build.py",
   "private_output_names": [
     "ICEIB2027_FULL_PAPER.docx",
     "ICEIB2027_FULL_PAPER.pdf",
@@ -14,12 +14,13 @@
     "ICEIB2027_EXTENDED_ABSTRACT.pdf",
     "ICEIB2027_EXTENDED_ABSTRACT.txt"
   ],
-  "baseline": "Round6 ca7d3e8 preserved; scientific narrative, matched comparisons, numeric units and cohort overview revision",
-  "native_Word_baseline_SHA256": "29a6b3a88fe4346ddc3708c0de65daea64a922fffbb7d127594047c262130907",
+  "baseline": "Preserved repaired Round7 six-page Word/PDF; a86064c scientific source; debb471 layout fix",
   "word_layout_policy": "explicit_type_no_document_grid_save_reopen_v1",
-  "private_docx_builder": "scripts/iceib2027_word_fixed_docx.py",
+  "private_docx_builder": "scripts/iceib2027_r8_docx.py",
   "private_pdf_renderer": "scripts/iceib2027_word_fixed_render.py",
   "private_layout_validation": "scripts/iceib2027_word_layout_validate.py",
-  "layout_revision": "word_layout_fix_20261130",
-  "last_validated_review_pdf_pages": 6
+  "layout_revision": "round8_scientific_enrichment_20261130",
+  "last_validated_review_pdf_pages": 8,
+  "preserved_Word_baseline_SHA256": "e7ba59452fef5ea08dd636c6088c6c268ef0b8f19d49930a9e45a3f75f2a1963",
+  "native_Microsoft_Word_runtime_tested": false
 }

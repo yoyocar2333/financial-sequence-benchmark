@@ -1,0 +1,23 @@
+{
+  "status": "PASSED",
+  "abstract_unchanged": true,
+  "expanded_abstract_unchanged": true,
+  "introduction_and_conclusion_unchanged": true,
+  "back_matter_unchanged_except_repository_link": true,
+  "equations_unchanged": 8,
+  "references_unchanged": 17,
+  "tables": 5,
+  "figures": 2,
+  "technical_contrasts": 8,
+  "fusion_settings": 10,
+  "matched_contrasts": 9,
+  "news_methods": 9,
+  "actual_configurations_checked": true,
+  "unrounded_denominators_verified": true,
+  "existing_CI_and_pvalue_sources_unchanged": true,
+  "aggregate_byte_identical_replay": true,
+  "independent_financial_validation": false,
+  "new_fits": 0,
+  "new_pvalues": 0,
+  "new_2026_evaluations": 0
+}

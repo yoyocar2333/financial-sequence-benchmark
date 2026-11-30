@@ -97,8 +97,9 @@ def check():
     for name in ['RESULTS.md','requirements.txt','notebooks/stock_market_models.ipynb']:
         original=subprocess.check_output(['git','show',BASE+':'+name],cwd=ROOT)
         if (ROOT/name).read_bytes()!=original:errors.append('legacy E0 changed: '+name)
-    # R6 adds authored source/audits while preserving prior releases; data prohibitions are unchanged.
-    if total>21_000_000:errors.append('release exceeds21MB')
+    # R8 adds original scientific figures and source/aggregate audits while preserving
+    # prior releases. The per-file2MB, raw-data/model and privacy exclusions stay fixed.
+    if total>22_000_000:errors.append('release exceeds22MB')
     result={'status':'FAILED' if errors else 'PASSED','public_files':len(files),'total_bytes':total,'copied_source_digests_verified':len(source_rows),'Python_files_parsed':python_count,'relative_links_checked':link_count,'E0_original_scientific_artifacts_unchanged':True,'raw_data_or_models_allowed':False,'errors':errors}
     if errors:raise AssertionError(json.dumps(result,ensure_ascii=False,indent=2))
     return result
