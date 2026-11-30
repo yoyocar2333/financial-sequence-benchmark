@@ -1,0 +1,35 @@
+{
+  "FULL_PAPER": {
+    "pages": 8,
+    "DOCX_save_reopen_page_counts": [
+      8,
+      8,
+      8
+    ],
+    "exported_from_final_saved_DOCX": true,
+    "renderer": "existing isolated LibreOffice UNO",
+    "financial_training": false
+  },
+  "ABSTRACT": {
+    "pages": 1,
+    "DOCX_save_reopen_page_counts": [
+      1,
+      1,
+      1
+    ],
+    "exported_from_final_saved_DOCX": true,
+    "renderer": "existing isolated LibreOffice UNO",
+    "financial_training": false
+  },
+  "EXTENDED_ABSTRACT": {
+    "pages": 1,
+    "DOCX_save_reopen_page_counts": [
+      1,
+      1,
+      1
+    ],
+    "exported_from_final_saved_DOCX": true,
+    "renderer": "existing isolated LibreOffice UNO",
+    "financial_training": false
+  }
+}

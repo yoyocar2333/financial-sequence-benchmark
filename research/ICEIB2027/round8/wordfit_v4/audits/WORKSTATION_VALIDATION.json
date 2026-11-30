@@ -1,0 +1,20 @@
+{
+  "status": "PASSED_FOR_WORKSTATION_REVIEW",
+  "PDF_pages": 8,
+  "cached_DOCX_pages": 8,
+  "source_elements_verified": 226,
+  "editable_equations": 8,
+  "reference_entries": 17,
+  "tables_unsplit": 5,
+  "fonts_spacing_margins_unchanged": true,
+  "Word_compatibility_unchanged_from_v1": true,
+  "automatic_reference_numbering_preserved": true,
+  "final_page_last_content_y_pt": 503.5,
+  "previous_y_pt": 765.5,
+  "additional_last_page_headroom_pt": 262.0,
+  "PDF_fonts_embedded": true,
+  "native_Microsoft_Word_tested_by_assistant": false,
+  "new_financial_fits": 0,
+  "new_inference": 0,
+  "new_2026_evaluations": 0
+}

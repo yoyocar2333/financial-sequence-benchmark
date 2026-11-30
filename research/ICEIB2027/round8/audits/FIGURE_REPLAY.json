@@ -1,0 +1,13 @@
+{
+  "status": "PASSED",
+  "copied_framework_and_rebuilt_result_figure_byte_identical": true,
+  "SHA256": {
+    "framework.png": "63f4657526bc039c2372479faaac6f13335da726b425eab29a3579627d0f4a6d",
+    "framework.svg": "eba102ca89b39b0adfe23eed78165998215e7b85041b7a4817b72ff426f60895",
+    "calibration_fusion.png": "3f88a72b26e70fcbe8779d6ff7fa9228f6f641b32a99d1a0037b8d1817290181",
+    "calibration_fusion.svg": "1a23a66d171cfd8d82b627b53203fe4f51b65d24dd13a613cbb3de849d24c73a"
+  },
+  "original_intervals_only": true,
+  "new_financial_fits": 0,
+  "new_inference": 0
+}

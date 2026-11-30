@@ -1,9 +1,9 @@
 {
-  "stage": "ICEIB2027_R7",
-  "source_directory": "round7",
-  "manuscript": "round7/ICEIB2027_FULL_PAPER.md",
-  "source_template": "round7/PAPER_TEMPLATE.md",
-  "builder": "scripts/iceib2027_r7_build.py",
+  "stage": "ICEIB2027_R8",
+  "source_directory": "round8/wordfit_v4",
+  "manuscript": "round8/wordfit_v4/ICEIB2027_FULL_PAPER.md",
+  "source_template": "round8/wordfit_v4/PAPER_TEMPLATE.md",
+  "builder": "scripts/iceib2027_wordfit_build.py",
   "private_output_names": [
     "ICEIB2027_FULL_PAPER.docx",
     "ICEIB2027_FULL_PAPER.pdf",
@@ -14,12 +14,22 @@
     "ICEIB2027_EXTENDED_ABSTRACT.pdf",
     "ICEIB2027_EXTENDED_ABSTRACT.txt"
   ],
-  "baseline": "Round6 ca7d3e8 preserved; scientific narrative, matched comparisons, numeric units and cohort overview revision",
-  "native_Word_baseline_SHA256": "29a6b3a88fe4346ddc3708c0de65daea64a922fffbb7d127594047c262130907",
+  "baseline": "Preserved repaired Round7 six-page Word/PDF; a86064c scientific source; debb471 layout fix",
   "word_layout_policy": "explicit_type_no_document_grid_save_reopen_v1",
-  "private_docx_builder": "scripts/iceib2027_word_fixed_docx.py",
+  "private_docx_builder": "scripts/iceib2027_r8_docx.py",
   "private_pdf_renderer": "scripts/iceib2027_word_fixed_render.py",
-  "private_layout_validation": "scripts/iceib2027_word_layout_validate.py",
-  "layout_revision": "word_layout_fix_20261130",
-  "last_validated_review_pdf_pages": 6
+  "private_layout_validation": "scripts/iceib2027_wordfit_check.py",
+  "layout_revision": "round8_formal_wordfit_v4_20261130",
+  "last_validated_review_pdf_pages": 8,
+  "preserved_Word_baseline_SHA256": "e7ba59452fef5ea08dd636c6088c6c268ef0b8f19d49930a9e45a3f75f2a1963",
+  "native_Microsoft_Word_runtime_tested": false,
+  "public_author_directory": "round8/public_author",
+  "public_author_Word": "round8/public_author/ICEIB2027_R8_20261130_AUTHOR.docx",
+  "public_author_PDF": "round8/public_author/ICEIB2027_R8_20261130_AUTHOR.pdf",
+  "public_author_review_pages": 8,
+  "public_author_native_Word_tested": false,
+  "native_Microsoft_Word_user_reported_pages": 8,
+  "native_Microsoft_Word_user_reported_application": "Microsoft Word",
+  "native_Microsoft_Word_confirmation_scope": "User confirmed this exact V4 DOCX as 8 pages; assistant has no native Word runtime",
+  "native_Microsoft_Word_confirmed_docx_SHA256": "6b09cda1f3eee5dd3499d346c049eefacf80fa267d70b1b040acf7c2a21c4084"
 }

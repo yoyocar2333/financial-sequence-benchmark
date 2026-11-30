@@ -1,0 +1,42 @@
+{
+  "status": "USER_CONFIRMED_EIGHT_PAGES",
+  "V1": {
+    "native_PDF_pages": 9,
+    "page9_first_reference": 10,
+    "producer": "Microsoft Word 2021",
+    "native_PDF_SHA256": "bee3140c419bdac0d57a43938288db343af92765de0ea685258dcfb1de49017a"
+  },
+  "V2": {
+    "user_reported_Word_pages": 9,
+    "page9_first_reference": 8,
+    "rejected": true
+  },
+  "V3": {
+    "native_PDF_pages": 9,
+    "page9_first_reference": 8,
+    "producer": "Microsoft Word 2021",
+    "native_PDF_SHA256": "a611ec8fb8895020b71a4d156c9fa142fb09d8661a531b9d235605a7944bece6"
+  },
+  "V4": {
+    "user_reported_Word_pages": 8,
+    "application": "Microsoft Word",
+    "confirmation_quote": "8頁了",
+    "DOCX_SHA256": "6b09cda1f3eee5dd3499d346c049eefacf80fa267d70b1b040acf7c2a21c4084",
+    "workstation_PDF_pages": 8,
+    "PDF_SHA256": "39a7bf423d010a775438f3382a932d9632c612e746199f9d85e401b61f01dd11",
+    "assistant_executed_native_Word": false,
+    "native_Word_exported_V4_PDF_obtained": false
+  },
+  "format_changes": "V4 moves Figure 2 before calibration interpretation and Table 5 before news interpretation; retains V3 wording, template fonts, spacing, margins, numbering and research data. V3 compacted figure canvas at unchanged 8.5pt figure type and shortened repeated wording/model labels relative to V1.",
+  "sensitivity": {
+    "method": "Private diagnostic copies only: increase minimum leading to 15pt for >=10pt paragraph styles. Never delivered. Not a native Word emulator or certification.",
+    "baseline_V1_pages": 9,
+    "candidate_V4_pages": 8,
+    "V4_last_content_y_pt": 743.1,
+    "stronger_15_6pt_all_styles_test_V4_pages": 9,
+    "scope": "One heuristic sensitivity is consistent with the user outcome; larger line expansion still overflows. Native user confirmation is the relevant pagination evidence."
+  },
+  "scientific_results_changed": false,
+  "new_financial_fits": 0,
+  "new_2026_evaluations": 0
+}
