@@ -1,0 +1,8 @@
+feature,definition,meaning,source
+revenue_yoy,Revenue(now)/revenue(prior-year comparable quarter) -1,Growth,scripts/e6_data.py
+eps_yoy_symmetric,(EPS(now)-EPS(prior))/(abs(now)+abs(prior)+0.1),Bounded symmetric earnings growth,scripts/e6_data.py
+gross_margin,Gross profit/revenue,Gross profitability,scripts/e6_data.py
+net_margin,Net income/revenue,Net profitability,scripts/e6_data.py
+operating_margin,Operating income/revenue,Operating profitability,scripts/e6_data.py
+cfo_margin,Operating cash flow/same-basis revenue; fiscal YTD matched for Apple,Cash generation per revenue,scripts/e6_data.py
+cash_asset_ratio,Cash and cash equivalents/total assets,Balance-sheet liquidity,scripts/e6_data.py

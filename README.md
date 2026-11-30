@@ -111,4 +111,4 @@ python -B scripts/e9a_reproduce.py --bundle research/E9a --out /tmp/e9b_replay_N
 
 ## ICEIB2027 conference preparation
 
-[100字英文摘要](research/ICEIB2027/ICEIB2027_ABSTRACT_DRAFT.md)、[三個標題](research/ICEIB2027/ICEIB2027_TITLE_OPTIONS.md)、[完整英文正文](research/ICEIB2027/ICEIB2027_FULL_PAPER.md)與[準備索引](research/ICEIB2027/README.md)承接最新E9b。官方模板審閱版實測7頁，三表兩圖；因MDPI模板使用條款，模板及模板版Word/PDF只保留本機，不在GitHub張貼。作者、出版管道、表單欄位與原生字型仍待確認。本輪未投稿／付款／新增金融訓練，PR供審閱不自動合併。
+[Round 7敘事與數字呈現修訂](research/ICEIB2027/round7/ICEIB2027_FULL_PAPER.md)、[185字主摘要](research/ICEIB2027/round7/ABSTRACT.md)、[268字延伸候選](research/ICEIB2027/round7/EXTENDED_ABSTRACT.md)、[整合修訂報告](research/ICEIB2027/round7/ROUND7_REVISION_REPORT.md)與[補充／重現索引](research/ICEIB2027/round7/README.md)。保留400字前言、五模型、原16篇文獻並新增一篇注意力量測文獻；全文預覽8頁、八條公式、全部八項技術及十組融合比較。將校準前後與超越常數控制分開，cohort時間表整合方法圖，完整匹配控制移至補充表。科學結果與教授聲明不變，沒有新訓練或2026評估。原生字型匯出、投稿路徑／欄位與最後作者核定仍待完成；Word/PDF模板二進位及原始資料保持私有。更新PR #11，不合併或投稿。

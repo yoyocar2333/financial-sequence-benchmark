@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="392.4pt" height="90pt" viewBox="0 0 392.4 90" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T21:31:07.515350</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 90
+L 392.4 90
+L 392.4 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.0632 19.35
+L 385.3368 19.35
+Q 388.476 19.35 388.476 18.63
+L 388.476 3.87
+Q 388.476 3.15 385.3368 3.15
+L 7.0632 3.15
+Q 3.924 3.15 3.924 3.87
+L 3.924 18.63
+Q 3.924 19.35 7.0632 19.35
+z
+" clip-path="url(#pc2c670e3f2)" style="fill: #edf1f4; stroke: #536777; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 7.0632 55.35
+L 126.3528 55.35
+Q 129.492 55.35 129.492 54.63
+L 129.492 30.87
+Q 129.492 30.15 126.3528 30.15
+L 7.0632 30.15
+Q 3.924 30.15 3.924 30.87
+L 3.924 54.63
+Q 3.924 55.35 7.0632 55.35
+z
+" clip-path="url(#pc2c670e3f2)" style="fill: #edf1f4; stroke: #536777; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 136.5552 55.35
+L 255.8448 55.35
+Q 258.984 55.35 258.984 54.63
+L 258.984 30.87
+Q 258.984 30.15 255.8448 30.15
+L 136.5552 30.15
+Q 133.416 30.15 133.416 30.87
+L 133.416 54.63
+Q 133.416 55.35 136.5552 55.35
+z
+" clip-path="url(#pc2c670e3f2)" style="fill: #edf1f4; stroke: #536777; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 266.0472 55.35
+L 385.3368 55.35
+Q 388.476 55.35 388.476 54.63
+L 388.476 30.87
+Q 388.476 30.15 385.3368 30.15
+L 266.0472 30.15
+Q 262.908 30.15 262.908 30.87
+L 262.908 54.63
+Q 262.908 55.35 266.0472 55.35
+z
+" clip-path="url(#pc2c670e3f2)" style="fill: #edf1f4; stroke: #536777; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 7.0632 86.85
+L 385.3368 86.85
+Q 388.476 86.85 388.476 86.13
+L 388.476 65.97
+Q 388.476 65.25 385.3368 65.25
+L 7.0632 65.25
+Q 3.924 65.25 3.924 65.97
+L 3.924 86.13
+Q 3.924 86.85 7.0632 86.85
+z
+" clip-path="url(#pc2c670e3f2)" style="fill: #f2f2ee; stroke: #536777; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="196.2" y="13.595469" transform="rotate(-0 196.2 13.595469)">Information augmentation → reference and candidate forecasts</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(24.920539 40.336398)">Technical indicators</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(34.43257 49.854539)">Representation</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 66.708 20.90127
+Q 66.708 24.301755 66.708 26.919618
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 68.408 23.519618
+L 66.708 26.919618
+L 65.008 23.519618
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 66.708 56.896436
+Q 66.708 59.846765 66.708 62.014471
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 68.408 58.614471
+L 66.708 62.014471
+L 65.008 58.614471
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(172.467734 40.336398)">Accounting</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(135.058438 49.854539)">Shrinkage, metadata, values</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 196.2 20.90127
+Q 196.2 24.301755 196.2 26.919618
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 197.9 23.519618
+L 196.2 26.919618
+L 194.5 23.519618
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 196.2 56.896436
+Q 196.2 59.846765 196.2 62.014471
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 197.9 58.614471
+L 196.2 62.014471
+L 194.5 58.614471
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(291.37325 40.336398)">News sentiment</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(276.104461 49.854539)">Density, historical prior</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 325.692 20.90127
+Q 325.692 24.301755 325.692 26.919618
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 327.392 23.519618
+L 325.692 26.919618
+L 323.992 23.519618
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 325.692 56.896436
+Q 325.692 59.846765 325.692 62.014471
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 327.392 58.614471
+L 325.692 62.014471
+L 323.992 58.614471
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(73.681797 73.636398)">Raw/calibrated forecasts → Brier, AUC, paired uncertainty</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(143.820742 83.154539)">→ interpretation of gains</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc2c670e3f2">
+   <rect x="0" y="0" width="392.4" height="90"/>
+  </clipPath>
+ </defs>
+</svg>

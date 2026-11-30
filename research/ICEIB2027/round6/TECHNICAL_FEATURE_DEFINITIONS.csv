@@ -1,0 +1,14 @@
+feature,definition,source
+ma_gap_atr,(SMA20-SMA60)/Wilder ATR14,scripts/e5_core.py
+ma_cross,Half change of sign(SMA20-SMA60),scripts/e5_core.py
+rsi_center,(Wilder RSI14-50)/50,scripts/e5_core.py
+macd_hist_atr,(EMA12-EMA26-EMA9 signal)/ATR14,scripts/e5_core.py
+bb_z,(Close-SMA20)/population SD20,scripts/e5_core.py
+bb_width,4*SD20/SMA20,scripts/e5_core.py
+range_position20,(Close-prior low20)/(prior high20-prior low20),scripts/e5_core.py
+breakout20,Indicator above prior high20 minus indicator below prior low20,scripts/e5_core.py
+volume_logratio20,log((Volume+1)/(prior mean Volume20+1)),scripts/e5_core.py
+breakout_confirmed,Breakout20 times indicator volume ratio >=1.5,scripts/e5_core.py
+adx_scaled,Wilder ADX14/100,scripts/e5_core.py
+di_balance,(positive DI-negative DI)/100,scripts/e5_core.py
+relative_qqq20,Stock minus QQQ20 log return scaled by current60 daily sigma*sqrt20,scripts/e5_core.py

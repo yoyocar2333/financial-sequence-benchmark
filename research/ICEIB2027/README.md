@@ -1,14 +1,7 @@
-# ICEIB2027 Conference Paper Preparation
+# ICEIB 2027 conference paper
 
-[100-word abstract](ICEIB2027_ABSTRACT_DRAFT.md) · [Title options](ICEIB2027_TITLE_OPTIONS.md) · [Author-written full paper](ICEIB2027_FULL_PAPER.md)
+Current version: [Round7 paper](round7/ICEIB2027_FULL_PAPER.md), [185-word main abstract](round7/ABSTRACT.md), [268-word extended candidate](round7/EXTENDED_ABSTRACT.md), [single revision report](round7/ROUND7_REVISION_REPORT.md), [supplement/reproduction index](round7/README.md). The framework distinguishes representation, information content and probability processing across four separate cohorts. All eight technical contrasts, ten fusion settings, original scientific results and professor-supplied declarations are preserved.
 
-教授審閱用的官方模板版Word/PDF與原始模板僅本機保存，**未公開**；MDPI禁止模板稿線上張貼。此GitHub目錄提供自撰正文、原創圖表、aggregate控制表、來源及生成程式，不以別的排版稿冒充模板稿。
+The rendered paper has8 pages including figures, references and back matter; the primary abstract has1 page. Original styles/margins remain unchanged. Native Palatino rendering, submission route/portal requirements and final author approval are pending. Publisher-template DOCX/PDF stay private.
 
-- [三項貢獻](ICEIB2027_CONTRIBUTIONS.md)
-- [投稿條件與待決定項目](ICEIB2027_SUBMISSION_CHECKLIST.md)
-- [來源／272項主張核對](ICEIB2027_SOURCE_AND_CLAIM_AUDIT.md)
-- [實際格式驗證](ICEIB2027_FORMAT_VALIDATION.md)
-- [修訂摘要](ICEIB2027_REVISION_SUMMARY.md)
-- [重現說明](REPRODUCIBILITY.md)
-
-承接E9b commit `3a1ab2e`。E9b PR8尚未合併，因此此工作分支PR以原E9b分支為base，僅比較會議稿準備變更；不自動合併。原E0–E9b數值、稿件與2026協定保留。
+Prior manuscripts: [Round6](round6/README.md), [Round5](round5/README.md), [Round4](round4/README.md), [Round3](round3/README.md), [Round2](round2/README.md). Use ACTIVE_MANUSCRIPT.json and the current builder; earlier root sources are historical. No new financial fit/p-value/2026 evaluation, merge or submission.

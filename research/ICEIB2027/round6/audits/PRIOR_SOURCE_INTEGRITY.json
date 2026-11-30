@@ -1,0 +1,8 @@
+{
+  "status": "PASSED",
+  "baseline_commit": "fd4ab00fe3c8ab2e4fd4d0dfdbf267f74608bf70",
+  "protected_files": 770,
+  "comparison": "Exact bytes of all prior tracked files except explicitly mutable entry/index/publication-packaging files",
+  "new_scientific_results": false,
+  "new_financial_2026_evaluation": false
+}

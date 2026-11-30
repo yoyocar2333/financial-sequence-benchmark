@@ -1,0 +1,242 @@
+{
+  "price_based_38": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "MA5",
+    "MA20",
+    "Volatility_10",
+    "RV5",
+    "RV20",
+    "VXN",
+    "VXN_Change",
+    "VIX",
+    "VIX_Change",
+    "reference_sign",
+    "past5",
+    "past20",
+    "past60",
+    "past120",
+    "z5",
+    "z20",
+    "z60",
+    "z120",
+    "context60_ex5",
+    "context60_ex5_z",
+    "context60_ex20",
+    "context60_ex20_z",
+    "context120_ex5",
+    "context120_ex5_z",
+    "context120_ex20",
+    "context120_ex20_z",
+    "sigma60",
+    "tail_up",
+    "tail_down",
+    "ztail_up",
+    "ztail_down",
+    "VIX_high",
+    "VXN_high"
+  ],
+  "technical_13": [
+    "ma_gap_atr",
+    "ma_cross",
+    "rsi_center",
+    "macd_hist_atr",
+    "bb_z",
+    "bb_width",
+    "range_position20",
+    "breakout20",
+    "volume_logratio20",
+    "breakout_confirmed",
+    "adx_scaled",
+    "di_balance",
+    "relative_qqq20"
+  ],
+  "news_features": {
+    "P": [
+      "past5",
+      "z5",
+      "context120_ex5_z",
+      "sigma60",
+      "VIX",
+      "VXN",
+      "reference_sign",
+      "conflict"
+    ],
+    "D": [
+      "past5",
+      "z5",
+      "context120_ex5_z",
+      "sigma60",
+      "VIX",
+      "VXN",
+      "reference_sign",
+      "conflict",
+      "news_present",
+      "news_log_count"
+    ],
+    "S": [
+      "past5",
+      "z5",
+      "context120_ex5_z",
+      "sigma60",
+      "VIX",
+      "VXN",
+      "reference_sign",
+      "conflict",
+      "news_present",
+      "news_log_count",
+      "news_signed_mean",
+      "news_signed_reference_interaction"
+    ],
+    "T": [
+      "past5",
+      "z5",
+      "context120_ex5_z",
+      "sigma60",
+      "VIX",
+      "VXN",
+      "reference_sign",
+      "conflict",
+      "news_present",
+      "news_log_count",
+      "news_signed_mean",
+      "news_signed_reference_interaction",
+      "news_type_earnings",
+      "news_type_product_launch",
+      "news_type_legal_regulatory",
+      "news_type_merger_acquisition"
+    ]
+  },
+  "candidate_configs": {
+    "logistic": [
+      {
+        "C": 0.001
+      },
+      {
+        "C": 0.01
+      },
+      {
+        "C": 0.1
+      }
+    ],
+    "xgboost": [
+      {
+        "max_depth": 2,
+        "min_child_weight": 20,
+        "reg_lambda": 10,
+        "learning_rate": 0.03
+      },
+      {
+        "max_depth": 3,
+        "min_child_weight": 30,
+        "reg_lambda": 20,
+        "learning_rate": 0.03
+      },
+      {
+        "max_depth": 4,
+        "min_child_weight": 50,
+        "reg_lambda": 40,
+        "learning_rate": 0.02
+      }
+    ],
+    "lightgbm": [
+      {
+        "num_leaves": 4,
+        "min_child_samples": 40,
+        "reg_lambda": 10,
+        "learning_rate": 0.03
+      },
+      {
+        "num_leaves": 8,
+        "min_child_samples": 60,
+        "reg_lambda": 20,
+        "learning_rate": 0.03
+      },
+      {
+        "num_leaves": 16,
+        "min_child_samples": 80,
+        "reg_lambda": 40,
+        "learning_rate": 0.02
+      }
+    ],
+    "lstm": [
+      {
+        "width": 32,
+        "lr": 0.001,
+        "weight_decay": 0.01
+      },
+      {
+        "width": 32,
+        "lr": 0.0003,
+        "weight_decay": 0.01
+      },
+      {
+        "width": 64,
+        "lr": 0.0003,
+        "weight_decay": 0.01
+      }
+    ],
+    "mamba": [
+      {
+        "width": 32,
+        "lr": 0.001,
+        "weight_decay": 0.01
+      },
+      {
+        "width": 32,
+        "lr": 0.0003,
+        "weight_decay": 0.01
+      },
+      {
+        "width": 64,
+        "lr": 0.0003,
+        "weight_decay": 0.01
+      }
+    ]
+  },
+  "folds": [
+    {
+      "name": "2016",
+      "fit_end": "2016-06-30",
+      "stop_start": "2016-07-01",
+      "stop_end": "2016-12-31",
+      "eval_start": "2017-01-01",
+      "eval_end": "2018-12-31"
+    },
+    {
+      "name": "2018",
+      "fit_end": "2018-06-30",
+      "stop_start": "2018-07-01",
+      "stop_end": "2018-12-31",
+      "eval_start": "2019-01-01",
+      "eval_end": "2020-12-31"
+    },
+    {
+      "name": "2020",
+      "fit_end": "2020-06-30",
+      "stop_start": "2020-07-01",
+      "stop_end": "2020-12-31",
+      "eval_start": "2021-01-01",
+      "eval_end": "2022-12-31"
+    }
+  ],
+  "split": {
+    "fit_end": "2022-12-31",
+    "stop_start": "2023-01-01",
+    "stop_end": "2023-06-30",
+    "cal_start": "2023-07-01",
+    "cal_end": "2023-12-31",
+    "test_start": "2024-01-01",
+    "test_end": "2025-12-31"
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ]
+}

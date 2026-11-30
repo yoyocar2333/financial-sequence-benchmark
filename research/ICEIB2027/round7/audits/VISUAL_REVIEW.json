@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-30",
+  "reviewer": "Assistant visual rendering review, not independent human QA or final author approval",
+  "pages": 8,
+  "all_pages_inspected": true,
+  "primary_abstract_pages": 1,
+  "extended_candidate_pages": 2,
+  "all_abstract_pages_inspected": true,
+  "formula_numbers_separately_aligned": true,
+  "figure_branches_and_cohort_grid_clear": true,
+  "engineering_and_MDPI_marks_preserved": true,
+  "template_font_sizes_line_spacing_margins_unchanged": true,
+  "native_Palatino_available": false,
+  "PIT_certification": false
+}
