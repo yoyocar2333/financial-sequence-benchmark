@@ -31,7 +31,10 @@ if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--bundle',type=Path,required=True);a=p.parse_args()
  from iceib2027_active import resolve,revision
  current=resolve(a.bundle)
- if current is not None and revision(current)=='r6':
+ if current is not None and revision(current)=='r7':
+  from iceib2027_r7_figure import main as active
+  active(current/'figures')
+ elif current is not None and revision(current)=='r6':
   from iceib2027_r6_figure import main as active
   active(current/'figures')
  elif current is not None and revision(current)=='r4':

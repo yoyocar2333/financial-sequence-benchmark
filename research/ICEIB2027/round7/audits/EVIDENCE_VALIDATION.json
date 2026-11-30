@@ -1,0 +1,20 @@
+{
+  "status": "PASSED",
+  "abstract_words": 185,
+  "extended_abstract_words": 268,
+  "introduction_preserved": true,
+  "professor_metadata_and_declarations_preserved": true,
+  "original_16_references_preserved": true,
+  "references": 17,
+  "equations": 8,
+  "technical_contrasts": 8,
+  "fusion_settings": 10,
+  "raw_alignment_diagnostics": 10,
+  "matched_content_contrasts": 9,
+  "source_CI_and_pvalues_byte_identical": true,
+  "unrounded_ratios_verified": true,
+  "byte_identical_replay": true,
+  "new_fits": 0,
+  "new_pvalues": 0,
+  "new_2026_financial_evaluations": 0
+}

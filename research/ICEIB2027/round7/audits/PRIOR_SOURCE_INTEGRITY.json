@@ -1,0 +1,17 @@
+{
+  "status": "PASSED",
+  "baseline_commit": "ca7d3e8fbd599f65eafc8e4ae29015682fcbecb6",
+  "protected_files": 812,
+  "mutable_entry_and_index_files": [
+    "README.md",
+    "provenance/public_sources.csv",
+    "research/ICEIB2027/ACTIVE_MANUSCRIPT.json",
+    "research/ICEIB2027/ARTIFACT_MANIFEST.csv",
+    "research/ICEIB2027/README.md",
+    "scripts/iceib2027_active.py",
+    "scripts/iceib2027_figures.py"
+  ],
+  "all_other_prior_tracked_bytes_unchanged": true,
+  "new_financial_models": false,
+  "new_2026_financial_evaluation": false
+}

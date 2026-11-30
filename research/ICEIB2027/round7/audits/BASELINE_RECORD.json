@@ -1,0 +1,10 @@
+{
+  "stage": "ICEIB2027_R7",
+  "date": "2026-11-30",
+  "source_commit": "ca7d3e8fbd599f65eafc8e4ae29015682fcbecb6",
+  "baseline_pages": 8,
+  "baseline_Word_sha256": "29a6b3a88fe4346ddc3708c0de65daea64a922fffbb7d127594047c262130907",
+  "baseline_PDF_sha256": "f298b79186c697ed1ce1ebf6c232b707d579dfdaf9289bd4adc283e7150a7825",
+  "scientific_evidence_commit": "6f29a9f8375b21ac2894878aa424f12b8d6fa138",
+  "declaration_authority": "Professor funding/roles and user-approved revision-specific data statement preserved; no final-author-approval assertion"
+}

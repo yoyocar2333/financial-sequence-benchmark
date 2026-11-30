@@ -1,16 +1,19 @@
 {
-  "stage": "ICEIB2027_R6",
-  "source_directory": "round6",
-  "manuscript": "round6/ICEIB2027_FULL_PAPER.md",
-  "source_template": "round6/PAPER_TEMPLATE.md",
-  "builder": "scripts/iceib2027_r6_build.py",
+  "stage": "ICEIB2027_R7",
+  "source_directory": "round7",
+  "manuscript": "round7/ICEIB2027_FULL_PAPER.md",
+  "source_template": "round7/PAPER_TEMPLATE.md",
+  "builder": "scripts/iceib2027_r7_build.py",
   "private_output_names": [
     "ICEIB2027_FULL_PAPER.docx",
     "ICEIB2027_FULL_PAPER.pdf",
     "ICEIB2027_ABSTRACT.docx",
     "ICEIB2027_ABSTRACT.pdf",
-    "ICEIB2027_ABSTRACT.txt"
+    "ICEIB2027_ABSTRACT.txt",
+    "ICEIB2027_EXTENDED_ABSTRACT.docx",
+    "ICEIB2027_EXTENDED_ABSTRACT.pdf",
+    "ICEIB2027_EXTENDED_ABSTRACT.txt"
   ],
-  "baseline": "Preserved R5; integrated scientific contribution revision and user-updated author/funding declarations",
-  "native_Word_baseline_SHA256": "2282090b0a829b468b6d034b94ecb6d3a3928a025fe3d8f8dba71a989169fbea"
+  "baseline": "Round6 ca7d3e8 preserved; scientific narrative, matched comparisons, numeric units and cohort overview revision",
+  "native_Word_baseline_SHA256": "29a6b3a88fe4346ddc3708c0de65daea64a922fffbb7d127594047c262130907"
 }
