@@ -15,5 +15,11 @@
     "ICEIB2027_EXTENDED_ABSTRACT.txt"
   ],
   "baseline": "Round6 ca7d3e8 preserved; scientific narrative, matched comparisons, numeric units and cohort overview revision",
-  "native_Word_baseline_SHA256": "29a6b3a88fe4346ddc3708c0de65daea64a922fffbb7d127594047c262130907"
+  "native_Word_baseline_SHA256": "29a6b3a88fe4346ddc3708c0de65daea64a922fffbb7d127594047c262130907",
+  "word_layout_policy": "explicit_type_no_document_grid_save_reopen_v1",
+  "private_docx_builder": "scripts/iceib2027_word_fixed_docx.py",
+  "private_pdf_renderer": "scripts/iceib2027_word_fixed_render.py",
+  "private_layout_validation": "scripts/iceib2027_word_layout_validate.py",
+  "layout_revision": "word_layout_fix_20261130",
+  "last_validated_review_pdf_pages": 6
 }

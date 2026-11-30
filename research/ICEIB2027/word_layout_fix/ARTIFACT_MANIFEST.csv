@@ -1,0 +1,12 @@
+path,sha256,bytes,scope
+research/ICEIB2027/word_layout_fix/PRIOR_SOURCE_INTEGRITY.json,55f95272da6243e732d96742fc3eeff6e73eabc17270b50fae9f1096f7e2a6b2,530,Word layout repair; no financial evidence changed; template binaries private
+research/ICEIB2027/word_layout_fix/README.md,fae8c0b8326376563635b6565469da4b8e74b776eebb5cf1c2c23df37cef71b2,4192,Word layout repair; no financial evidence changed; template binaries private
+research/ICEIB2027/word_layout_fix/SOURCE_INDEX.csv,e9668511ffeabbd659883e9f205cd460c1dfd52d692c3c8fc93938b0f0232059,938,Word layout repair; no financial evidence changed; template binaries private
+research/ICEIB2027/word_layout_fix/VISUAL_REVIEW.json,f7af64c05a4003df82db47890e9705473cf885fc052e25c15e396c966168bb23,481,Word layout repair; no financial evidence changed; template binaries private
+research/ICEIB2027/word_layout_fix/WORD_LAYOUT_VALIDATION.json,45532e9bb71ddc51c1291938fb290907e085ddb6e1c11e587662b1164d2b1d5d,1712,Word layout repair; no financial evidence changed; template binaries private
+scripts/iceib2027_word_fixed_docx.py,ed73538104c0d13aa603b3c5439eb4172442e5025173693c263422f0ad9afbe7,1370,Word layout repair; no financial evidence changed; template binaries private
+scripts/iceib2027_word_fixed_render.py,b9154cebbc8d258b54b3f224dbac95df54e80a92f2ed1d59ce845d5251cc40f0,1079,Word layout repair; no financial evidence changed; template binaries private
+scripts/iceib2027_word_layout_repair.py,c0b6dc84c74199c637500194c0af0a985f2c3c8bed5075d3432fa6684526f415,5552,Word layout repair; no financial evidence changed; template binaries private
+scripts/iceib2027_word_layout_validate.py,e1dd326ecf943d310e96057d517c02b254750f594936bf4f61b8399dd2500104,6595,Word layout repair; no financial evidence changed; template binaries private
+scripts/iceib2027_word_roundtrip.py,0083cacf3b8489c6ba8a45e491c4d4e5204608bae3339de6500ac5ea72c777e0,5366,Word layout repair; no financial evidence changed; template binaries private
+scripts/test_iceib2027_word_layout.py,0cbf2f4f20d4598889b969647cddb8f6fcefa977daa672902885ec381c66901a,2046,Word layout repair; no financial evidence changed; template binaries private
