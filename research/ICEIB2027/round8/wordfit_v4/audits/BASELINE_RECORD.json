@@ -1,0 +1,11 @@
+{
+  "stage": "ICEIB2027_R8",
+  "date": "2026-11-30",
+  "baseline_pages": 6,
+  "baseline_Word_sha256": "e7ba59452fef5ea08dd636c6088c6c268ef0b8f19d49930a9e45a3f75f2a1963",
+  "baseline_PDF_sha256": "82e29e5857afbbc7ccb9fb9c310929e4d708165eefd9a44b4a702d6b1c2cab38",
+  "baseline_scientific_source_commit": "a86064ceb039ebb2e00b78e061be0558274dc84c",
+  "baseline_layout_fix_commit": "debb4715ab668fb94bb723aafcf9ef53c121e688",
+  "parent_main_commit": "9f92854642300a836c22436e8e8688c478d16a57",
+  "native_Microsoft_Word_runtime_available": false
+}

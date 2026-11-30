@@ -4,7 +4,7 @@
 
 | 我想看 | 從這裡開始 |
 | --- | --- |
-| 最新投稿稿件 | [ICEIB 2027 論文索引](research/ICEIB2027/README.md) · [Round 8 正文](research/ICEIB2027/round8/ICEIB2027_FULL_PAPER.md) |
+| 最新投稿稿件 | [ICEIB 2027 論文索引](research/ICEIB2027/README.md) · [Round 8 V4 正文](research/ICEIB2027/round8/wordfit_v4/ICEIB2027_FULL_PAPER.md) |
 | Word／PDF 下載 | [Round 8 Word 作者稿](research/ICEIB2027/round8/public_author/ICEIB2027_R8_20261130_AUTHOR.docx) · [配對 PDF（8 頁）](research/ICEIB2027/round8/public_author/ICEIB2027_R8_20261130_AUTHOR.pdf) |
 | 實驗結果 | [跨實驗摘要](docs/RESEARCH_SUMMARY_ZH_TW.md) · [投稿版補充結果](research/ICEIB2027/round8/SUPPLEMENTARY_MATERIALS.md) |
 | 重現結果 | [公開重現指南](docs/REPRODUCIBILITY.md) · [程式入口](scripts/RESEARCH_CODE_INDEX.md) |

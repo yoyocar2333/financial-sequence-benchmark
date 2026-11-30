@@ -22,7 +22,8 @@ def build(repo,out):
  if current is None:raise ValueError('No active conference source registered')
  third=(current/'PAPER_TEMPLATE.md').exists()
  import importlib
- main=importlib.import_module('iceib2027_'+revision(current)+'_build').main
+ wordfit=(current/'WORD_FIT_PROFILE.json').exists()
+ main=importlib.import_module('iceib2027_wordfit_build' if wordfit else 'iceib2027_'+revision(current)+'_build').main
  if Path(out).resolve()!=(current.resolve()):
   if Path(out).exists():raise FileExistsError('Choose a new output directory; original conference baseline is preserved')
   Path(out).mkdir(parents=True)
@@ -30,6 +31,7 @@ def build(repo,out):
   if revision(current) in ['r6','r7','r8']:
    if revision(current) in ['r7','r8']:names.append('EXTENDED_ABSTRACT.md')
    names.append('REFERENCES.json');shutil.copytree(current/'figures',Path(out)/'figures')
+  if wordfit:names.append('WORD_FIT_PROFILE.json')
   for name in names:shutil.copy2(current/name,Path(out)/name)
   if third:
    (Path(out)/'audits').mkdir()

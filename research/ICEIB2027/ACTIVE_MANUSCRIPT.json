@@ -1,9 +1,9 @@
 {
   "stage": "ICEIB2027_R8",
-  "source_directory": "round8",
-  "manuscript": "round8/ICEIB2027_FULL_PAPER.md",
-  "source_template": "round8/PAPER_TEMPLATE.md",
-  "builder": "scripts/iceib2027_r8_build.py",
+  "source_directory": "round8/wordfit_v4",
+  "manuscript": "round8/wordfit_v4/ICEIB2027_FULL_PAPER.md",
+  "source_template": "round8/wordfit_v4/PAPER_TEMPLATE.md",
+  "builder": "scripts/iceib2027_wordfit_build.py",
   "private_output_names": [
     "ICEIB2027_FULL_PAPER.docx",
     "ICEIB2027_FULL_PAPER.pdf",
@@ -18,8 +18,8 @@
   "word_layout_policy": "explicit_type_no_document_grid_save_reopen_v1",
   "private_docx_builder": "scripts/iceib2027_r8_docx.py",
   "private_pdf_renderer": "scripts/iceib2027_word_fixed_render.py",
-  "private_layout_validation": "scripts/iceib2027_word_layout_validate.py",
-  "layout_revision": "round8_scientific_enrichment_20261130",
+  "private_layout_validation": "scripts/iceib2027_wordfit_check.py",
+  "layout_revision": "round8_formal_wordfit_v4_20261130",
   "last_validated_review_pdf_pages": 8,
   "preserved_Word_baseline_SHA256": "e7ba59452fef5ea08dd636c6088c6c268ef0b8f19d49930a9e45a3f75f2a1963",
   "native_Microsoft_Word_runtime_tested": false,
@@ -27,5 +27,9 @@
   "public_author_Word": "round8/public_author/ICEIB2027_R8_20261130_AUTHOR.docx",
   "public_author_PDF": "round8/public_author/ICEIB2027_R8_20261130_AUTHOR.pdf",
   "public_author_review_pages": 8,
-  "public_author_native_Word_tested": false
+  "public_author_native_Word_tested": false,
+  "native_Microsoft_Word_user_reported_pages": 8,
+  "native_Microsoft_Word_user_reported_application": "Microsoft Word",
+  "native_Microsoft_Word_confirmation_scope": "User confirmed this exact V4 DOCX as 8 pages; assistant has no native Word runtime",
+  "native_Microsoft_Word_confirmed_docx_SHA256": "6b09cda1f3eee5dd3499d346c049eefacf80fa267d70b1b040acf7c2a21c4084"
 }

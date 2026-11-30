@@ -1,5 +1,7 @@
 # ICEIB 2027 Round 8: scientific enrichment and visual evidence
 
+**Current formal layout: [Word-fit V4](wordfit_v4/README.md).** The user confirmed its pinned DOCX as eight pages in Microsoft Word; its workstation PDF also has eight pages. Active-source commands select V4. The original source/artifact measurements below remain preserved as the Round 8 baseline, not native Word certification of that earlier artifact.
+
 **Word / PDF downloads:** [editable author Word](public_author/ICEIB2027_R8_20261130_AUTHOR.docx) · [matching eight-page PDF](public_author/ICEIB2027_R8_20261130_AUTHOR.pdf) · [version/layout notes](public_author/README.md). These independently formatted author copies are public; publisher-template review copies remain private.
 
 Read the [paper](ICEIB2027_FULL_PAPER.md), unchanged [185-word abstract](ICEIB2027_ABSTRACT.md), [268-word extended abstract](EXTENDED_ABSTRACT.md), [integrated revision report](ROUND8_REVISION_REPORT.md) and [complete supplementary/source index](SUPPLEMENTARY_MATERIALS.md).

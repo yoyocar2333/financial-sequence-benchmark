@@ -1,0 +1,15 @@
+{
+  "edition": "Formal Round8 Word-fit V4, native-PDF-informed float ordering",
+  "body_font_points_unchanged": 11,
+  "changes": "Retain V3 text, equations, sizes and figures; move Figure 2 before calibration interpretation and Table 5 before its interpretation to reduce observed Word pagination gaps.",
+  "display_substitutions": {
+    "L2; C 0.001 / 0.001; lbfgs, 500 iterations": "L2; C 0.001 (both); lbfgs, 500 iterations",
+    "Histogram trees; depth 3; child weight 30; \u03bb 20; \u03b7 0.03 (both)": "Histogram; depth 3; child weight 30; \u03bb 20; \u03b7 0.03",
+    "Leaf-wise; leaves 8 / 16; child size 60 / 80; \u03bb 20 / 40; \u03b7 0.03 / 0.02; no depth cap": "Leaf-wise; leaves 8/16; child size 60/80; \u03bb 20/40; \u03b7 0.03/0.02; depth \u22121",
+    "One layer; width 32 / 32; \u03b7 0.0003 / 0.001": "Width 32/32; \u03b7 0.0003/0.001",
+    "One block; width 32 / 64; \u03b7 0.0003; state 16, convolution 4, expansion 2": "Width 32/64; \u03b7 0.0003; state 16, conv 4, expand 2",
+    "| AAPL ref. BS |": "| AAPL ref. |",
+    "| TSLA ref. BS |": "| TSLA ref. |"
+  },
+  "layout_revision": "wordfit_v4"
+}
