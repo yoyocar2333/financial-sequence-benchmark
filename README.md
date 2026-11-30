@@ -1,8 +1,19 @@
-# Financial Sequence Benchmark — E0–E8a.1
+# Financial Sequence Benchmark
 
-以AAPL、TSLA為主，研究從隔日股價預測、波動幅度、多尺度趨勢／反轉，到新聞條件與投資者技術分析的可辨識資訊。這是可稽核的研究基準，不預設複雜模型、均值回歸或新聞一定有效。
+本專案以 AAPL、TSLA 的五日股價反轉預測為主，檢驗技術指標、財報與新聞是否帶來額外資訊，以及分數改善有多少可由機率收縮或校準解釋。
 
-**整體結果：個別設定有數值改善，但尚未建立跨股票、通過主要多重比較校正且具有同市場狀態排序能力的穩定優勢。2024–2025為已反覆檢視的探索性樣本；2026獨立驗證未執行。**
+| 我想看 | 從這裡開始 |
+| --- | --- |
+| 最新投稿稿件 | [ICEIB 2027 論文索引](research/ICEIB2027/README.md) · [Round 7 正文](research/ICEIB2027/round7/ICEIB2027_FULL_PAPER.md) |
+| 實驗結果 | [跨實驗摘要](docs/RESEARCH_SUMMARY_ZH_TW.md) · [投稿版補充結果](research/ICEIB2027/round7/SUPPLEMENTARY_MATERIALS.md) |
+| 重現結果 | [公開重現指南](docs/REPRODUCIBILITY.md) · [程式入口](scripts/RESEARCH_CODE_INDEX.md) |
+
+**主要發現**：技術特徵未建立穩定增益。財報融合的部分改善可由簡單的機率收縮重現。Apple 新聞實驗中，發文密度重現大部分觀察到的分數改善，追加情緒的點估計較小。三類實驗各自對照同批樣本上的基準。詳見 [Round 7 正文](research/ICEIB2027/round7/ICEIB2027_FULL_PAPER.md)。
+
+## 研究歷程與重現命令
+
+<details>
+<summary>展開 E0–E9b 實驗索引、資料政策及各階段命令</summary>
 
 ## 研究路徑
 
@@ -97,11 +108,11 @@ python -B scripts/e8a1_validate.py --bundle research/E8a1
 
 ## E9b：表觀預測增益的來源
 
-[目前英文論文與繁中摘要](research/E9a/PAPER_DRAFT.md)｜[Word](research/E9a/PAPER_DRAFT.docx)｜[PDF](research/E9a/PAPER_DRAFT.pdf)｜[E9b完整研究索引](research/E9b/README.md)
+[E9b 工作論文與繁中摘要](research/E9a/PAPER_DRAFT.md)｜[Word](research/E9a/PAPER_DRAFT.docx)｜[PDF](research/E9a/PAPER_DRAFT.pdf)｜[E9b完整研究索引](research/E9b/README.md)
 
 **Understanding the Sources of Apparent Predictive Gains in Financial Machine Learning**：以技術表示、基本面融合與機率收縮、新聞密度／情緒及時間證據串接既有研究。修訂含60個固定開發期分類fit、6個輔助fit、319項主張與40文獻，原始科學結果保留。不同cohort不合併分數，局部正向及未顯著結果均呈現；2024–2025已反覆探索。
 
-[修改摘要](research/E9b/E9B_REVISION_SUMMARY.md)、[補強結果](research/E9b/EXPERIMENTAL_STRENGTHENING_REPORT.md)、[研究缺口](research/E9b/EXPERIMENTAL_GAP_REGISTER.md)及[重現命令](research/E9a/REPRODUCIBILITY.md)。E9a資料授權決策保留，E3c2026不改未執行，E8b不啟動。本輪PR供審閱，**不自動合併main**。
+[修改摘要](research/E9b/E9B_REVISION_SUMMARY.md)、[補強結果](research/E9b/EXPERIMENTAL_STRENGTHENING_REPORT.md)、[研究缺口](research/E9b/EXPERIMENTAL_GAP_REGISTER.md)及[重現命令](research/E9a/REPRODUCIBILITY.md)。E9a資料授權決策保留，E3c2026不改未執行，E8b不啟動。
 
 ```bash
 python -B scripts/e9a_validate.py --bundle research/E9a
@@ -109,8 +120,4 @@ python -B scripts/test_e9b.py
 python -B scripts/e9a_reproduce.py --bundle research/E9a --out /tmp/e9b_replay_NEW --figures
 ```
 
-## ICEIB2027 conference preparation
-
-最新Word／PDF排版已修正為全文6頁、兩份摘要各1頁；[修復紀錄與生成流程](research/ICEIB2027/word_layout_fix/README.md)。文件經實際儲存、兩次重開及同源PDF匯出，不再沿用舊頁數快取。論文內容與數據不變；以下Round7的8頁描述屬修復前歷史版。
-
-[Round 7敘事與數字呈現修訂](research/ICEIB2027/round7/ICEIB2027_FULL_PAPER.md)、[185字主摘要](research/ICEIB2027/round7/ABSTRACT.md)、[268字延伸候選](research/ICEIB2027/round7/EXTENDED_ABSTRACT.md)、[整合修訂報告](research/ICEIB2027/round7/ROUND7_REVISION_REPORT.md)與[補充／重現索引](research/ICEIB2027/round7/README.md)。保留400字前言、五模型、原16篇文獻並新增一篇注意力量測文獻；全文預覽8頁、八條公式、全部八項技術及十組融合比較。將校準前後與超越常數控制分開，cohort時間表整合方法圖，完整匹配控制移至補充表。科學結果與教授聲明不變，沒有新訓練或2026評估。原生字型匯出、投稿路徑／欄位與最後作者核定仍待完成；Word/PDF模板二進位及原始資料保持私有。更新PR #11，不合併或投稿。
+</details>
