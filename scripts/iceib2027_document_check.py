@@ -61,6 +61,7 @@ if __name__=='__main__':
  current=resolve(a.bundle)
  if current is not None:
   import importlib
-  active=getattr(importlib.import_module('iceib2027_'+revision(current)+'_document_check'),'main')
+  module='iceib2027_word_layout_validate' if (a.layout/'checks/word_layout_policy.json').exists() else 'iceib2027_'+revision(current)+'_document_check'
+  active=getattr(importlib.import_module(module),'main')
   active(a.template,current,a.layout)
  else:main(a.template,a.bundle,a.layout)

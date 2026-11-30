@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-30",
+  "reviewer": "Assistant visual inspection, not independent human QA",
+  "main_pages": 6,
+  "main_page_images_inspected": true,
+  "final_export_pixels_equal_inspected_prototype": true,
+  "primary_abstract_pages": 1,
+  "extended_abstract_pages": 1,
+  "all_abstract_pages_inspected": true,
+  "template_publisher_marks_retained": true,
+  "no_content_cut_to_fit": true,
+  "no_font_or_margin_reduction": true,
+  "native_Microsoft_Word_runtime_tested": false
+}

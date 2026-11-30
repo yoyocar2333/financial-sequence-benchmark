@@ -1,0 +1,58 @@
+{
+  "FULL_PAPER": {
+    "pages": 6,
+    "cached_DOCX_pages": 6,
+    "reopened_page_counts": [
+      6,
+      6,
+      6
+    ],
+    "scientific_prose_and_numbers_SHA256": "6728749a9225555707cac8f82f106c06aaf8380a86d51097cc495dcc66637bc9",
+    "scientific_text_exact": true,
+    "native_equations_unchanged": 8,
+    "original_images_preserved": true,
+    "page_dimensions_and_margins_unchanged": true,
+    "manual_page_breaks": 0,
+    "duplicate_updateFields": false,
+    "fonts_embedded_in_PDF": true
+  },
+  "ABSTRACT": {
+    "pages": 1,
+    "cached_DOCX_pages": 1,
+    "reopened_page_counts": [
+      1,
+      1,
+      1
+    ],
+    "scientific_prose_and_numbers_SHA256": "cead0b73653af0969e40eb2d45f46ef25fe1e19e1e1b00cc66c932fd59723e76",
+    "scientific_text_exact": true,
+    "native_equations_unchanged": 0,
+    "original_images_preserved": true,
+    "page_dimensions_and_margins_unchanged": true,
+    "manual_page_breaks": 0,
+    "duplicate_updateFields": false,
+    "fonts_embedded_in_PDF": true
+  },
+  "EXTENDED_ABSTRACT": {
+    "pages": 1,
+    "cached_DOCX_pages": 1,
+    "reopened_page_counts": [
+      1,
+      1,
+      1
+    ],
+    "scientific_prose_and_numbers_SHA256": "18788be3caefb4f1feef616ea2ffa5539bf7c44362e438187f84179e377d43a0",
+    "scientific_text_exact": true,
+    "native_equations_unchanged": 0,
+    "original_images_preserved": true,
+    "page_dimensions_and_margins_unchanged": true,
+    "manual_page_breaks": 0,
+    "duplicate_updateFields": false,
+    "fonts_embedded_in_PDF": true
+  },
+  "status": "PASSED",
+  "native_Microsoft_Word_runtime_tested": false,
+  "PDF_font_substitution": "P052 for unavailable Palatino Linotype",
+  "new_financial_fits": 0,
+  "new_2026_evaluation": 0
+}

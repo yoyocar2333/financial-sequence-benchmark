@@ -1,0 +1,17 @@
+{
+  "status": "PASSED",
+  "baseline_commit": "a86064ceb039ebb2e00b78e061be0558274dc84c",
+  "protected_prior_tracked_files": 845,
+  "exceptions": [
+    "README.md",
+    "provenance/public_sources.csv",
+    "research/ICEIB2027/ACTIVE_MANUSCRIPT.json",
+    "research/ICEIB2027/ARTIFACT_MANIFEST.csv",
+    "research/ICEIB2027/README.md",
+    "scripts/iceib2027_document_check.py",
+    "scripts/iceib2027_docx.py",
+    "scripts/iceib2027_render_pdf.py"
+  ],
+  "all_other_bytes_unchanged": true,
+  "scientific_results_changed": false
+}
