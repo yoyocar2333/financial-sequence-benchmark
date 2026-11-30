@@ -12,6 +12,10 @@
 
 投稿前仍須確認 Microsoft Word 的原生字型與分頁、投稿系統欄位，以及作者最後核定。
 
+## Word／PDF 直接下載
+
+[Round 8 可編輯 Word 作者稿](round8/public_author/ICEIB2027_R8_20261130_AUTHOR.docx) · [配對 PDF：實際 8 頁](round8/public_author/ICEIB2027_R8_20261130_AUTHOR.pdf) · [版本與排版說明](round8/public_author/README.md)。公開作者稿使用自製排版及嵌入字型；正式出版商模板稿保留於私人交付。
+
 ## 歷史版本
 
 [Round 7](round7/README.md) · [Round 7 分頁修復](word_layout_fix/README.md) · [Round 6](round6/README.md) · [Round 5](round5/README.md) · [Round 4](round4/README.md) · [Round 3](round3/README.md) · [Round 2](round2/README.md)

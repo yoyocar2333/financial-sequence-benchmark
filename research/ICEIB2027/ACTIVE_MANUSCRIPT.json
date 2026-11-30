@@ -22,5 +22,10 @@
   "layout_revision": "round8_scientific_enrichment_20261130",
   "last_validated_review_pdf_pages": 8,
   "preserved_Word_baseline_SHA256": "e7ba59452fef5ea08dd636c6088c6c268ef0b8f19d49930a9e45a3f75f2a1963",
-  "native_Microsoft_Word_runtime_tested": false
+  "native_Microsoft_Word_runtime_tested": false,
+  "public_author_directory": "round8/public_author",
+  "public_author_Word": "round8/public_author/ICEIB2027_R8_20261130_AUTHOR.docx",
+  "public_author_PDF": "round8/public_author/ICEIB2027_R8_20261130_AUTHOR.pdf",
+  "public_author_review_pages": 8,
+  "public_author_native_Word_tested": false
 }

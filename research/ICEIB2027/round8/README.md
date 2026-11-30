@@ -1,5 +1,7 @@
 # ICEIB 2027 Round 8: scientific enrichment and visual evidence
 
+**Word / PDF downloads:** [editable author Word](public_author/ICEIB2027_R8_20261130_AUTHOR.docx) · [matching eight-page PDF](public_author/ICEIB2027_R8_20261130_AUTHOR.pdf) · [version/layout notes](public_author/README.md). These independently formatted author copies are public; publisher-template review copies remain private.
+
 Read the [paper](ICEIB2027_FULL_PAPER.md), unchanged [185-word abstract](ICEIB2027_ABSTRACT.md), [268-word extended abstract](EXTENDED_ABSTRACT.md), [integrated revision report](ROUND8_REVISION_REPORT.md) and [complete supplementary/source index](SUPPLEMENTARY_MATERIALS.md).
 
 The saved DOCX, two reopenings and corresponding PDF are **8/8/8/8 pages**, including references, in the existing isolated LibreOffice/P052 review environment. Both standalone abstracts are one page. Template body type remains 11 pt; no font, paragraph spacing or page margin was reduced. Native Microsoft Word/Palatino pagination remains untested. Template-formatted documents are privately delivered, not public Git artifacts. [Layout evidence](audits/WORD_LAYOUT_VALIDATION.json) and [artifact hashes](audits/PRIVATE_ARTIFACT_MANIFEST.csv) identify the exact pair.
