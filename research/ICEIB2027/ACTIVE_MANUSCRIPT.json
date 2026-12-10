@@ -1,9 +1,8 @@
 {
   "stage": "ICEIB2027_R8",
-  "source_directory": "round8/wordfit_v4",
-  "manuscript": "round8/wordfit_v4/ICEIB2027_FULL_PAPER.md",
-  "source_template": "round8/wordfit_v4/PAPER_TEMPLATE.md",
-  "builder": "scripts/iceib2027_wordfit_build.py",
+  "source_directory": "current",
+  "manuscript": "current/ICEIB2027_FULL_PAPER.md",
+  "builder": null,
   "private_output_names": [
     "ICEIB2027_FULL_PAPER.docx",
     "ICEIB2027_FULL_PAPER.pdf",
@@ -16,10 +15,9 @@
   ],
   "baseline": "Preserved repaired Round7 six-page Word/PDF; a86064c scientific source; debb471 layout fix",
   "word_layout_policy": "explicit_type_no_document_grid_save_reopen_v1",
-  "private_docx_builder": "scripts/iceib2027_r8_docx.py",
   "private_pdf_renderer": "scripts/iceib2027_word_fixed_render.py",
   "private_layout_validation": "scripts/iceib2027_wordfit_check.py",
-  "layout_revision": "round8_formal_wordfit_v4_20261130",
+  "layout_revision": "AUTHOR_UPLOADED_R8_20261210",
   "last_validated_review_pdf_pages": 8,
   "preserved_Word_baseline_SHA256": "e7ba59452fef5ea08dd636c6088c6c268ef0b8f19d49930a9e45a3f75f2a1963",
   "native_Microsoft_Word_runtime_tested": false,
@@ -28,8 +26,11 @@
   "public_author_PDF": "round8/public_author/ICEIB2027_R8_20261130_AUTHOR.pdf",
   "public_author_review_pages": 8,
   "public_author_native_Word_tested": false,
-  "native_Microsoft_Word_user_reported_pages": 8,
-  "native_Microsoft_Word_user_reported_application": "Microsoft Word",
-  "native_Microsoft_Word_confirmation_scope": "User confirmed this exact V4 DOCX as 8 pages; assistant has no native Word runtime",
-  "native_Microsoft_Word_confirmed_docx_SHA256": "6b09cda1f3eee5dd3499d346c049eefacf80fa267d70b1b040acf7c2a21c4084"
+  "native_Microsoft_Word_user_reported_pages": null,
+  "authoritative_format": "docx",
+  "authoritative_Word_SHA256": "e63ab90634f467f74e47a7bbc81df137fb121da46584c378e67587b048cccaa2",
+  "default_generation_disabled": true,
+  "previous_source_directory": "round8/wordfit_v4",
+  "current_review_PDF_pages": 8,
+  "selection_note": "Use the uploaded manually adjusted original Round8, not V4. Word kept byte-identical; a new read-only PDF export is eight pages. Cached Word pages are not native runtime evidence."
 }

@@ -1,6 +1,6 @@
 # ICEIB 2027 Round 8: scientific enrichment and visual evidence
 
-**Current formal layout: [Word-fit V4](wordfit_v4/README.md).** The user confirmed its pinned DOCX as eight pages in Microsoft Word; its workstation PDF also has eight pages. Active-source commands select V4. The original source/artifact measurements below remain preserved as the Round 8 baseline, not native Word certification of that earlier artifact.
+**Current author document: [manually adjusted original R8](../current/README.md), selected 2026-12-10.** This directory and [Word-fit V4](wordfit_v4/README.md) are preserved historical editions. The default active-source generator is locked to protect the private author-edited Word. Use an explicit historical bundle and a new output directory for replay. The artifact measurements below describe the original Round 8 baseline.
 
 **Word / PDF downloads:** [editable author Word](public_author/ICEIB2027_R8_20261130_AUTHOR.docx) · [matching eight-page PDF](public_author/ICEIB2027_R8_20261130_AUTHOR.pdf) · [version/layout notes](public_author/README.md). These independently formatted author copies are public; publisher-template review copies remain private.
 

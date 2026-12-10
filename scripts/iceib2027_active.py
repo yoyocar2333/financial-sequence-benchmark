@@ -4,9 +4,16 @@ from pathlib import Path
 
 def resolve(bundle):
  bundle=Path(bundle)
+ author_source=bundle/'CURRENT_SOURCE.json'
+ if author_source.exists() and json.loads(author_source.read_text()).get('authoritative_format')=='docx':
+  raise ValueError('Current manuscript is an author-edited Word document. Preserve its bytes; default regeneration is disabled. Use an explicit historical source bundle and a new output directory for historical replay.')
  if (bundle/'PAPER_TEMPLATE.md').exists() or (bundle/'REVISED_PAPER_TEMPLATE.md').exists():return bundle
  path=bundle/'ACTIVE_MANUSCRIPT.json'
- if path.exists():return bundle/json.loads(path.read_text())['source_directory']
+ if path.exists():
+  selection=json.loads(path.read_text())
+  if selection.get('authoritative_format')=='docx':
+   raise ValueError('Current manuscript is an author-edited Word document; do not overwrite it with the former V4 generator. Explicit historical bundles remain reproducible.')
+  return bundle/selection['source_directory']
  return None
 
 def revision(bundle):
