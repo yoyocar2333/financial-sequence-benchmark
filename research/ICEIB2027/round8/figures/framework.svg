@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="392.4pt" height="129.6pt" viewBox="0 0 392.4 129.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T18:35:57.997913</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 129.6
+L 392.4 129.6
+L 392.4 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 0 25.92
+L 74.556 25.92
+L 74.556 12.96
+L 0 12.96
+z
+" clip-path="url(#pf1331e829c)" style="fill: #dce6ed; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 74.556 25.92
+L 196.2 25.92
+L 196.2 12.96
+L 74.556 12.96
+z
+" clip-path="url(#pf1331e829c)" style="fill: #dce6ed; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 196.2 25.92
+L 302.148 25.92
+L 302.148 12.96
+L 196.2 12.96
+z
+" clip-path="url(#pf1331e829c)" style="fill: #dce6ed; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 302.148 25.92
+L 392.4 25.92
+L 392.4 12.96
+L 302.148 12.96
+z
+" clip-path="url(#pf1331e829c)" style="fill: #dce6ed; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 0 45.36
+L 74.556 45.36
+L 74.556 25.92
+L 0 25.92
+z
+" clip-path="url(#pf1331e829c)" style="fill: #f1f5f7; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 74.556 45.36
+L 196.2 45.36
+L 196.2 25.92
+L 74.556 25.92
+z
+" clip-path="url(#pf1331e829c)" style="fill: #f1f5f7; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 196.2 45.36
+L 302.148 45.36
+L 302.148 25.92
+L 196.2 25.92
+z
+" clip-path="url(#pf1331e829c)" style="fill: #f1f5f7; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 302.148 45.36
+L 392.4 45.36
+L 392.4 25.92
+L 302.148 25.92
+z
+" clip-path="url(#pf1331e829c)" style="fill: #f1f5f7; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 0 64.8
+L 74.556 64.8
+L 74.556 45.36
+L 0 45.36
+z
+" clip-path="url(#pf1331e829c)" style="fill: #ffffff; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 74.556 64.8
+L 196.2 64.8
+L 196.2 45.36
+L 74.556 45.36
+z
+" clip-path="url(#pf1331e829c)" style="fill: #ffffff; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 196.2 64.8
+L 302.148 64.8
+L 302.148 45.36
+L 196.2 45.36
+z
+" clip-path="url(#pf1331e829c)" style="fill: #ffffff; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 302.148 64.8
+L 392.4 64.8
+L 392.4 45.36
+L 302.148 45.36
+z
+" clip-path="url(#pf1331e829c)" style="fill: #ffffff; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 0 84.24
+L 74.556 84.24
+L 74.556 64.8
+L 0 64.8
+z
+" clip-path="url(#pf1331e829c)" style="fill: #f1f5f7; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 74.556 84.24
+L 196.2 84.24
+L 196.2 64.8
+L 74.556 64.8
+z
+" clip-path="url(#pf1331e829c)" style="fill: #f1f5f7; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 196.2 84.24
+L 302.148 84.24
+L 302.148 64.8
+L 196.2 64.8
+z
+" clip-path="url(#pf1331e829c)" style="fill: #f1f5f7; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 302.148 84.24
+L 392.4 84.24
+L 392.4 64.8
+L 302.148 64.8
+z
+" clip-path="url(#pf1331e829c)" style="fill: #f1f5f7; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 0 103.68
+L 74.556 103.68
+L 74.556 84.24
+L 0 84.24
+z
+" clip-path="url(#pf1331e829c)" style="fill: #ffffff; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 74.556 103.68
+L 196.2 103.68
+L 196.2 84.24
+L 74.556 84.24
+z
+" clip-path="url(#pf1331e829c)" style="fill: #ffffff; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 196.2 103.68
+L 302.148 103.68
+L 302.148 84.24
+L 196.2 84.24
+z
+" clip-path="url(#pf1331e829c)" style="fill: #ffffff; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 302.148 103.68
+L 392.4 103.68
+L 392.4 84.24
+L 302.148 84.24
+z
+" clip-path="url(#pf1331e829c)" style="fill: #ffffff; stroke: #71818d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="196.2" y="7.496266" transform="rotate(-0 196.2 7.496266)">Market cohorts: AAPL/TSLA; news: Apple only</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="37.278" y="21.785469" transform="rotate(-0 37.278 21.785469)">Experiment</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="135.378" y="21.785469" transform="rotate(-0 135.378 21.785469)">Fit / development</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="249.174" y="21.785469" transform="rotate(-0 249.174 21.785469)">Evaluation / sample</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="347.274" y="21.785469" transform="rotate(-0 347.274 21.785469)">Critical control</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="37.278" y="37.985469" transform="rotate(-0 37.278 37.985469)">Technical</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(85.64968 33.872266)">2012–22; 2023 H1 stop</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(97.326555 42.098672)">2023 H2 calibrate</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(230.824625 33.872266)">2024–25</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(212.501813 42.098672)">482 dates / stock</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="347.274" y="37.985469" transform="rotate(-0 347.274 37.985469)">Representation</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="37.278" y="57.425469" transform="rotate(-0 37.278 57.425469)">Accounting</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="135.378" y="57.425469" transform="rotate(-0 135.378 57.425469)">Same market calendar</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(230.824625 53.312266)">2024–25</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(212.501813 61.538672)">482 dates / stock</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(319.354156 53.312266)">Same-weight</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(328.799117 61.538672)">constant</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(18.997023 72.752266)">Matched</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(13.774172 80.978672)">accounting</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(77.572688 72.752266)">Expanding fits, fixed config</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(93.617766 80.978672)">No repeated search</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(230.824625 72.752266)">2017–22</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(208.447047 80.978672)">1,450 dates / stock</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(310.990953 72.752266)">Zero / duplicated</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(333.450875 80.978672)">values</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="37.278" y="96.305469" transform="rotate(-0 37.278 96.305469)">Apple news</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(118.868078 92.192266)">2023 fit</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(87.816516 100.418672)">2024 select / calibrate</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(214.314703 92.192266)">2025: 230 dates</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(196.675875 100.418672)">65 extremes; 22 thinned</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(328.334273 92.192266)">Density /</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(316.545172 100.418672)">historical prior</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 37.278 106.326896
+Q 37.278 110.482604 37.278 113.855687
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 38.978 110.455687
+L 37.278 113.855687
+L 35.578 110.455687
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 196.2 106.326896
+Q 196.2 110.482604 196.2 113.855687
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 197.9 110.455687
+L 196.2 113.855687
+L 194.5 110.455687
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 347.274 106.326896
+Q 347.274 110.482604 347.274 113.855687
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 348.974 110.455687
+L 347.274 113.855687
+L 345.574 110.455687
+" style="fill: none; stroke: #536777; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="196.2" y="123.521469" transform="rotate(-0 196.2 123.521469)">Raw / calibrated forecasts → scores and paired uncertainty → interpretation</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf1331e829c">
+   <rect x="0" y="0" width="392.4" height="129.6"/>
+  </clipPath>
+ </defs>
+</svg>

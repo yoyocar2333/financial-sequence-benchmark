@@ -1,0 +1,23 @@
+{
+  "status": "PASSED",
+  "pages": 8,
+  "cached_DOCX_pages": 8,
+  "open_reopen_page_counts": [
+    8,
+    8,
+    8
+  ],
+  "source_MD_parts_verified": 226,
+  "equations": 8,
+  "all_five_tables_unsplit": true,
+  "embedded_fonts": true,
+  "DOCX_full_body_font_styles_embedded": 4,
+  "external_file_paths": false,
+  "independent_author_layout": true,
+  "publisher_template_loaded": false,
+  "publisher_logos": false,
+  "native_Microsoft_Word_tested": false,
+  "original_research_results_changed": false,
+  "new_financial_fits": 0,
+  "new_2026_evaluation": 0
+}

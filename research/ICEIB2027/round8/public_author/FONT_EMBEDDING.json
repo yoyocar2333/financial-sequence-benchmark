@@ -1,0 +1,31 @@
+{
+  "status": "PASSED",
+  "fonts": [
+    {
+      "style": "Regular",
+      "unmodified_font_sha256": "8d6951ea5fc4a9656df4802227292c7943186364929f00b97629e70daf228439",
+      "embedding_rights_bits": 0,
+      "full_font": true
+    },
+    {
+      "style": "Bold",
+      "unmodified_font_sha256": "cfbe3d2edd46ae844b7eb95012f9274776801873e27b2230bbf751645f011888",
+      "embedding_rights_bits": 0,
+      "full_font": true
+    },
+    {
+      "style": "Italic",
+      "unmodified_font_sha256": "2d826fdde37518f7393052764703fc8ec120ef1e19ba49b50fcc6b6186b8aa78",
+      "embedding_rights_bits": 0,
+      "full_font": true
+    },
+    {
+      "style": "BoldItalic",
+      "unmodified_font_sha256": "23d013c7c9708b09be7517ddc3bff8322c5dfa16c629a68f6be2a860e2693698",
+      "embedding_rights_bits": 0,
+      "full_font": true
+    }
+  ],
+  "document_XML_and_styles_unchanged": true,
+  "native_Word_tested": false
+}

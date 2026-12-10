@@ -42,7 +42,7 @@ def package(path):
                 if rel.get('Id')not in ids or not rel.get('Type','').endswith('/image')or rel.get('TargetMode')=='External':continue
                 target=rel.get('Target');target=target.lstrip('/')if target.startswith('/')else posixpath.normpath(posixpath.join(posixpath.dirname(part),target))
                 media.add(hashlib.sha256(z.read(target)).hexdigest())
-        return dict(text=text,math=math,geometry=geometry,media=media,pages=int(app.findtext('a:Pages',namespaces=NS)or 0),update_fields=len(settings.findall('w:updateFields',NS)),grids=[e.get('{'+W+'}type')for e in d.findall('.//w:docGrid',NS)],page_breaks=len(d.xpath('//w:br[@w:type="page"]',namespaces=NS)))
+        return dict(text=text,math=math,geometry=geometry,media=media,unique_package_members=len(z.namelist())==len(set(z.namelist())),pages=int(app.findtext('a:Pages',namespaces=NS)or 0),update_fields=len(settings.findall('w:updateFields',NS)),grids=[e.get('{'+W+'}type')for e in d.findall('.//w:docGrid',NS)],page_breaks=len(d.xpath('//w:br[@w:type="page"]',namespaces=NS)))
 
 def main(template,bundle,layout):
     baseline=layout/'source_before_word_repair';records=json.loads((layout/'checks/WORD_ROUNDTRIP.json').read_text());result={}
@@ -57,6 +57,7 @@ def main(template,bundle,layout):
                 if E.QName(key).localname!='code':assert new['geometry'][prop].get(key)==val,(kind,prop,key)
         assert all(g!='lines'for g in new['grids'])
         assert new['page_breaks']==old['page_breaks']==0
+        assert new['unique_package_members'],'Duplicate final DOCX ZIP parts'
         assert new['update_fields']<=1
         assert len(set(records[kind]['DOCX_save_reopen_page_counts']))==1
         with fitz.open(layout/(name+'.pdf'))as pdf:
@@ -69,9 +70,31 @@ def main(template,bundle,layout):
                 assert re.search(r'\b'+str(i+1)+' of '+str(count)+r'\b',p.get_text()),kind
                 for b in p.get_text('blocks'):assert b[0]>=-1 and b[1]>=-1 and b[2]<=p.rect.width+1 and b[3]<=p.rect.height+1
             if kind=='FULL_PAPER':
-                for label in ['Table 1.','Table 2.']:
+                table_tails={'Table 1.':'Mamba','Table 2.':'Mamba'}
+                meta=json.loads((bundle/'audits/MANUSCRIPT_METADATA.json').read_text())
+                if meta.get('stage')=='ICEIB2027_R8':table_tails.update({'Table 3.':'Mamba','Table 4.':'Price-only','Table 5.':'Extreme-event historical prior'})
+                for label,tail in table_tails.items():
                     pages=[p for p in pdf if re.search('(?m)^'+re.escape(label),p.get_text())]
-                    assert len(pages)==1 and 'Mamba'in pages[0].get_text(),'Split main table'
+                    assert len(pages)==1 and tail in pages[0].get_text(),'Split main table: '+label
+                if meta.get('stage')=='ICEIB2027_R8':
+                    assert len(re.findall(r'(?m)^Figure [12]\.',text))==2
+                    # Catch a stale editable document even if its own PDF is consistent.
+                    source=(bundle/'ICEIB2027_FULL_PAPER.md').read_text();checked=0
+                    for line in source.splitlines():
+                        line=line.strip()
+                        if not line or line.startswith(('![','`'))or line=='## Back Matter':continue
+                        if line.startswith('|'):
+                            cells=[c.strip()for c in line.strip('|').split('|')]
+                            if all(re.fullmatch(r':?-+:?',c)for c in cells):continue
+                            values=cells
+                        else:
+                            value=re.sub(r'^#+ |^\d+\. (?=[A-Z])','',line)
+                            value=re.sub(r'\[([^\]]+)\]\(https?://[^)]+\)',r'\1',value).replace('**','')
+                            values=[value]
+                        for value in values:assert norm(value)in norm(new['text']),'Stale DOCX vs Markdown: '+value[:80]
+                        checked+=len(values)
+                    assert (layout/'ICEIB2027_ABSTRACT.txt').read_text().strip()in source
+                    assert (layout/'ICEIB2027_ABSTRACT.txt').read_text().strip()==(bundle/'ABSTRACT.md').read_text().split('\n\n',1)[1].strip()
                 assert len(new['math'])==8
                 assert 'jjding@ntu.edu.tw'in text and 'NSTC 114-2221-E-002-122-MY2'in text
                 assert any('financial-sequence-benchmark'in link.get('uri','')for page in pdf for link in page.get_links())

@@ -1,0 +1,17 @@
+{
+  "values": {
+    "news_density_point_share_percent": "96.70380034766049896200449724",
+    "lstm_within_pipeline_calibration_reduction_percent": "3.629232642347473552322673450",
+    "lstm_beyond_calibrated_constant_percent": "0.3953075557210497426918320131",
+    "mamba_beyond_calibrated_constant_percent": "0.4816294695676828081381933755614972126208",
+    "mamba_within_pipeline_calibration_reduction_percent": "3.683545503662740132981988905"
+  },
+  "formulas": {
+    "news": "100*density_gain/total_gain; same cohort; descriptive nested-score ratio, not causal",
+    "within": "100*(raw_fusion_BS-cal_fusion_BS)/raw_fusion_BS",
+    "beyond": "100*(cal_constant_BS-cal_fusion_BS)/cal_constant_BS"
+  },
+  "source": "research/ICEIB2027/round2/tables/R2_SCORE_INTERPRETATION.csv",
+  "unrounded_inputs": true,
+  "new_pvalues": 0
+}

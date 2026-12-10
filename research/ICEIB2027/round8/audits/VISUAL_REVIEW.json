@@ -1,0 +1,23 @@
+{
+  "status": "PASSED_FOR_PROFESSOR_REVIEW",
+  "review_method": "Assistant visual inspection of every rendered final page, plus source/layout checks; not independent human QA",
+  "full_pages": 8,
+  "standalone_abstract_pages": 1,
+  "extended_abstract_pages": 1,
+  "tables_unsplit": 5,
+  "figures_readable": 2,
+  "native_equations": 8,
+  "references": 17,
+  "body_font_points": 11,
+  "fonts_and_margins_not_reduced": true,
+  "template_figure_font_points": 8.5,
+  "new_figure_font_points": 8.5,
+  "manual_page_breaks": 0,
+  "source_MD_DOCX_PDF_conclusions_consistent": true,
+  "independent_human_QA": false,
+  "native_Microsoft_Word_tested": false,
+  "PDF_font": "Embedded P052 substitutes unavailable Palatino Linotype",
+  "final_author_approval": "PENDING",
+  "publication_route_and_portal_requirements": "PENDING",
+  "PDF_SHA256": "aecfa5ce16748816a988a9c05d24d6eec714a27d160c38ff775daea67b191a72"
+}

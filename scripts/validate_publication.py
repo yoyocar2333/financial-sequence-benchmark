@@ -7,19 +7,24 @@ BASE='e6aceaac73b4c66744f0fe9098da613de63d140f'
 BLOCKED_SUFFIXES={'.pt','.pth','.ckpt','.pkl','.pickle','.joblib','.ubj','.safetensors','.onnx','.npz','.zip','.parquet','.jsonl'}
 FORBIDDEN_CSV={'article_text','body','text','headline','title','summary','content','article_id','record_id','prompt','response','api_key','access_token'}
 EMPTY_SCHEMA_TEMPLATES={'research/E8a1/PILOT_SAMPLE_MANIFEST.csv','research/E8a1/MANUAL_QA_PENDING.csv'}
-OWN_REPORTS={'research/E9a/PAPER_DRAFT.docx','research/E9a/PAPER_DRAFT.pdf'}
+AUTHOR_DIR='research/ICEIB2027/round8/public_author'
+AUTHOR_REPORTS={AUTHOR_DIR+'/ICEIB2027_R8_20261130_AUTHOR.docx',AUTHOR_DIR+'/ICEIB2027_R8_20261130_AUTHOR.pdf'}
+OWN_REPORTS={'research/E9a/PAPER_DRAFT.docx','research/E9a/PAPER_DRAFT.pdf'}|AUTHOR_REPORTS
 
 def check_own_report(path,name,secret,private_prefix):
-    """Narrow exception for two authored, hash-pinned reports; not arbitrary binaries."""
+    """Narrow exceptions for reviewed, hash-pinned author documents; no publisher templates."""
     if name not in OWN_REPORTS:raise ValueError('not an approved report path')
-    with (ROOT/'research/E9a/DOCUMENT_ARTIFACT_MANIFEST.csv').open() as f:
+    base=ROOT/AUTHOR_DIR if name in AUTHOR_REPORTS else ROOT/'research/E9a'
+    with (base/'DOCUMENT_ARTIFACT_MANIFEST.csv').open() as f:
         rows=list(csv.DictReader(f))
     entry=[r for r in rows if r['path']==name]
     if len(entry)!=1 or entry[0]['sha256']!=sha(path):
         raise ValueError('report not pinned to reviewed artifact')
-    quality=json.loads((ROOT/'research/E9a/checks/document_quality.json').read_text())
+    quality=json.loads((base/('document_quality.json'if name in AUTHOR_REPORTS else'checks/document_quality.json')).read_text())
     if quality['status']!='PASSED' or not quality['embedded_fonts'] or quality['external_file_paths']:
         raise ValueError('document quality evidence incomplete')
+    if name in AUTHOR_REPORTS and (not quality['independent_author_layout']or quality['publisher_template_loaded']or quality['publisher_logos']):
+        raise ValueError('publisher-formatted files cannot use the author-copy exception')
     raw=path.read_bytes()
     if private_prefix.encode() in raw or secret.search(raw.decode('latin1')):
         raise ValueError('private report metadata')
@@ -97,8 +102,9 @@ def check():
     for name in ['RESULTS.md','requirements.txt','notebooks/stock_market_models.ipynb']:
         original=subprocess.check_output(['git','show',BASE+':'+name],cwd=ROOT)
         if (ROOT/name).read_bytes()!=original:errors.append('legacy E0 changed: '+name)
-    # R6 adds authored source/audits while preserving prior releases; data prohibitions are unchanged.
-    if total>21_000_000:errors.append('release exceeds21MB')
+    # User requested paired public Word/PDF author copies; preserve past releases.
+    # Per-file2MB and raw-data/model/privacy exclusions stay fixed; templates stay private.
+    if total>23_000_000:errors.append('release exceeds23MB')
     result={'status':'FAILED' if errors else 'PASSED','public_files':len(files),'total_bytes':total,'copied_source_digests_verified':len(source_rows),'Python_files_parsed':python_count,'relative_links_checked':link_count,'E0_original_scientific_artifacts_unchanged':True,'raw_data_or_models_allowed':False,'errors':errors}
     if errors:raise AssertionError(json.dumps(result,ensure_ascii=False,indent=2))
     return result

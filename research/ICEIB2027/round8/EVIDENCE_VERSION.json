@@ -1,0 +1,7 @@
+{
+  "commit": "6f29a9f8375b21ac2894878aa424f12b8d6fa138",
+  "prior_manuscript_commit": "fd4ab00fe3c8ab2e4fd4d0dfdbf267f74608bf70",
+  "latest_source_bundle": "research/ICEIB2027/round6",
+  "latest_source_ref": "research/iceib2027-readability-r2-20261123",
+  "self_referential_commit_not_included": true
+}

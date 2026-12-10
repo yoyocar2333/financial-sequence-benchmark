@@ -125,7 +125,7 @@ if __name__=='__main__':
   import importlib
   registry=current.parent/'ACTIVE_MANUSCRIPT.json'
   policy=json.loads(registry.read_text()) if registry.exists() else {}
-  module='iceib2027_word_fixed_docx' if policy.get('source_directory')==current.name and policy.get('word_layout_policy') else 'iceib2027_'+revision(current)+'_docx'
+  module='iceib2027_word_fixed_docx' if revision(current)=='r7'and policy.get('source_directory')==current.name and policy.get('word_layout_policy') else 'iceib2027_'+revision(current)+'_docx'
   active=getattr(importlib.import_module(module),'main')
   active(a.template,current,a.out)
  else:main(a.template,a.bundle,a.out)
