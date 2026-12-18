@@ -1,0 +1,15 @@
+{
+  "version":"RLF-dev-v1", "stocks":["AAPL","TSLA"], "h":[1,5],
+  "folds":[2016,2018,2020], "first":"2012-01-01", "last":"2022-12-30",
+  "targets":["price","diff","return","log"], "seed":42, "window":60,
+  "ridge_alpha":100,
+  "xgb":{"n_estimators":150,"early_stopping_rounds":15,"tree_method":"hist","max_bin":64,"max_depth":2,"min_child_weight":20,"reg_lambda":10,"learning_rate":0.03,"n_jobs":2,"subsample":0.8,"colsample_bytree":0.8,"objective":"reg:squarederror"},
+  "mamba":{"width":32,"epochs":4,"lr":0.001,"weight_decay":0.01,"batch":8,"clip":1.0,"fraction":0.1,"duty":0.25},
+  "correction":{"half_lives":[10,60],"ridge_alpha":20,"lambda":1,"min_history":20,"rolling":20},
+  "blocks":[20,60], "bootstrap_seed":20261218, "bootstrap_reps":4999,
+  "input_sha256":{
+    "AAPL":"0fafe58fae51d4606e7f4aaada9488094127474d4d1db07ee7e4bfafa3647458",
+    "TSLA":"377ef1c2a499059f8a357c5abb564ad03fbf438e03c6b86cc7cdc6639fd8b264",
+    "QQQ":"04ed609ecc55d812697e05a80ad460f27b8f4eb7e01b0d4614cd6c22c024ae95"
+  }
+}
