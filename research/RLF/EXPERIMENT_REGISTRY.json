@@ -1,0 +1,80 @@
+{
+  "version": "RLF-dev-v1",
+  "status": "development completed",
+  "stages": [
+    "RLF0",
+    "RLF1",
+    "RLF2"
+  ],
+  "development_through": "2022-12-30",
+  "independent_confirmation": false,
+  "config": "config.json",
+  "protocol": "EXPERIMENT_PROTOCOL.md",
+  "plan_sha256": "8d1cdcf98d9e4342bc3117c8e812835a06773ab99439a1bad194ffc9aed067ab",
+  "fits": 144,
+  "python": "3.10.12",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.15.2",
+    "scikit-learn": "1.6.1",
+    "xgboost-cpu": "3.0.5",
+    "torch": "2.6.0+cu124",
+    "mamba-ssm": "2.2.4",
+    "causal-conv1d": "1.5.0.post8"
+  },
+  "gpu": "RTX 4090",
+  "guard": "own_safety_v1",
+  "seed": 42,
+  "private_ledger_sha256": {
+    "AAPL": "6a83eeb44009a596072d3f5382367d367616406b2d6ea3edb3830c30cc40f2ee",
+    "TSLA": "8ac251dcf4b6daa5f391f635da6ed6b2bc3241ad89220eb3de2be2a9288ab542"
+  },
+  "analysis_sha256": {
+    "tables/acf.csv": "d6d05f64ab2b177bf859a7039dfc833859959d7627fc7e4322b6637a6ec83300",
+    "tables/availability_audit.csv": "f6f0723d2c372ae53b24bd65ad0d7c3a0879ddad146716aad61b504779d92071",
+    "tables/cross_stock.csv": "4ea7fb37237643531ebd0b70ddabd8dce51f10a2cb71b4dd157ba78353b12690",
+    "tables/diagnostics.csv": "d6b1f505c56f3529e583c917fd0f465b8afe0d7dfadd4556e625ce3d2710b831",
+    "tables/equal_stock.csv": "42c414966bb4eb1829e4afbe28d8b7968bc89233b0651d1f3b52c6b132382e60",
+    "tables/metrics.csv": "a406a164556004bd8c72808723e91c2429227ab1bd22dbbbc197249a8f2133ab",
+    "tables/paired.csv": "7cf6f2fee0147b0ddeed4c2ab583abc356d7563b948a5ff47e003281d81bcd15",
+    "tables/rolling.csv": "e57d544f4a8a5a670e642721356ffb89e6fe47dbb3a162ef09b5d24cd9c95ecd",
+    "tables/stopping_paths.csv": "f2a87a425d113f3c08ff7aef5e08aff0d4a2328c94c0329968d867cac326335d",
+    "tables/training.csv": "d0443a4baa3fea01002b3c6f6bd8931e9853ba49ca5c7c4f5c15dccb5a18703e",
+    "residual.py": "ff22f36570acf719bb40f92bed5b8164b8daac4f1567e7a2d3b9fa202d1292d0",
+    "evaluate.py": "3fc9bd9a36a985501239b46886c7f18b6a4be5ee400318c6c51c40207fb5dd19",
+    "test_rlf.py": "380b45b59355042187414b6a396a5b095b7e6c26145a7dbe09a42d39ea20c9ab",
+    "figures.py": "62cb6786b5628bb79d8a25a69e45f8161bd88d6f4e24f6135d3e19f4f88c1f6a"
+  },
+  "files": {
+    "research/RLF/config.json": "ddf8c52cd5074c457c0fdb50cdd2c52267dbbe5acef22137409aaf02f6f6c5ac",
+    "research/RLF/EXPERIMENT_PROTOCOL.md": "7ffc6d234c5f08b0a72f26f963eca6b048b0cd314f571d16da617a55b3714af5",
+    "research/RLF/base.py": "be8c87e0e68f4a509d6e45a55f8fae6d9f9ea298db13ff34191e75fb4b4afc76",
+    "scripts/e3b_protocol.py": "fdc0c47a5e15554e76c1b774a2abf59888b8df8a2cb059d99262c07f2ddc70f1",
+    "scripts/e3b_models.py": "13ec778a41bd7eebaff48d93ec21f1d75bffea4872538432ec376ace0edb5657",
+    "scripts/mamba_resource_guard_own_safety.py": "b0b01ba090a7cc91b3169a46ab764e8da1d7fbf2a2a8dd154f27c3345fba2423",
+    "scripts/mamba_resource_guard.py": "30c91e9b8195f323cc7ae63eacab36af9c1317f69e6f0f495920812931d5234c",
+    "scripts/e9b_core.py": "f4552608f687ff2667c5f6e32a5e1ba385097536f49d394e109c51e64acba813"
+  },
+  "inputs": {
+    "AAPL": {
+      "rows": 3272,
+      "start": "2010-01-04",
+      "end": "2022-12-30",
+      "sha256": "0fafe58fae51d4606e7f4aaada9488094127474d4d1db07ee7e4bfafa3647458"
+    },
+    "TSLA": {
+      "rows": 3150,
+      "start": "2010-06-29",
+      "end": "2022-12-30",
+      "sha256": "377ef1c2a499059f8a357c5abb564ad03fbf438e03c6b86cc7cdc6639fd8b264"
+    },
+    "QQQ": {
+      "rows": 3272,
+      "start": "2010-01-04",
+      "end": "2022-12-30",
+      "sha256": "04ed609ecc55d812697e05a80ad460f27b8f4eb7e01b0d4614cd6c22c024ae95"
+    }
+  },
+  "mask_sha256": "b31f86b1ce7207d7b99bbb59658a471e98db4ca2c9d55f50af149d866add3489"
+}
