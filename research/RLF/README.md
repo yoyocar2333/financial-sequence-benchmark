@@ -53,3 +53,12 @@ python figures.py --tables "$RLF_RUN/tables" --out "$RLF_RUN/figures"
 * 價格為回溯調整水準。報酬以小數記，bias 是預測減實際，diagnostics.mean 是相反號。MSFE、alignment、penalty、gain 單位為報酬平方。改善為正。等股表的 RMSE 和 R² 先逐股計算再平均，min、median、max、worst_stock 均針對 MSFE。improved 指相對自身 R0 的改善比例。
 * R0 不修正，R1 兩股平均，R2 個股平均，E10/E60 為 R3 指數加權，R4 為完整殘差 Ridge，R6 僅用基礎預測。保留 R5 編號供後續收縮實驗。paired.csv 的 difference 是 reference 減 candidate。若 reference 寫成 price_R0 等，則對照不同目標。bootstrap 區間為逐項區間，多重檢定看兩欄 Holm p。
 * 私人輸出保留 plan.json、masks.csv、兩組佇列的逐次紀錄與模型、各股 ledger.csv.gz。ledger 中 error 是原始報酬殘差，R0–R6 欄為加法修正量，最終預測為 forecast 加對應欄。history_count 與 last_update_used 記錄可用集合的上界，基準列只作時間對照。無逐日行情、模型或逐筆預測上傳。
+
+## 作者版下載與文件核對
+
+依據本專案的第一階段摘要獨立排版，未使用會議模板。以 python-docx 1.2.0 執行 `python author_report.py brief.docx` 可重建編輯稿，再使用 LibreOffice Writer 7.3.7 載入、回存並轉出 PDF。發布版已核對 Writer 與 PDF 實際各 4 頁，A4，PDF 字型嵌入。未在 Microsoft Word 測試分頁。下列連結固定到報告提交，檔案 SHA256 如下。
+
+| 下載 | SHA256 |
+|---|---|
+| [可編輯 Word](https://raw.githubusercontent.com/yoyocar2333/financial-sequence-benchmark/a4dead854200ddb15639986547d02a00a1b95cf4/research/RLF/RLF_PHASE1_V1_20261218_AUTHOR.docx) | `3b19fa6d9c25b9dfd7c6daf93b18b16b38bc39e7d051c896e5533f691717c6c1` |
+| [配對 PDF](https://raw.githubusercontent.com/yoyocar2333/financial-sequence-benchmark/a4dead854200ddb15639986547d02a00a1b95cf4/research/RLF/RLF_PHASE1_V1_20261218_AUTHOR.pdf) | `fb0188ba3d90bf8c01de1b6b51190ce982290ad43e7fe363a4490e1cc34f343a` |
